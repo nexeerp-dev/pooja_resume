@@ -2,496 +2,932 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pooja Tiwari — Business Development | ERP &amp; Digital Solutions</title>
-<meta name="description" content="Resume of Pooja Tiwari — Business Development, ERP (Odoo) &amp; Digital Solutions, Client Relationships. Mumbai, India.">
+<meta name="description" content="Pooja Tiwari — Business Development, ERP (Odoo) &amp; Digital Solutions, Client Relationships. Mumbai, India.">
+<meta name="theme-color" content="#060d1a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#1b4c7d; --navy-dark:#133a61; --ink:#2d343c; --muted:#4b555f;
-    --line:#d6dee7; --bg:#eef2f6; --paper:#ffffff; --tint:#f3f7fb; --hl:#fff1b8;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);
-    font-family:Aptos,Inter,"Segoe UI",Calibri,"Helvetica Neue",Arial,sans-serif;
-    font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:var(--navy);text-decoration:none}
-  a:hover{text-decoration:underline}
+:root{
+  --bg:#060d1a; --ink:#e8eef6; --muted:#9fb0c4; --dim:#6b7d93;
+  --a1:#5aa9ff; --a2:#8b7bff; --a3:#3ee0c5; --gold:#ffd27a;
+  --glass:rgba(255,255,255,.045); --glass2:rgba(255,255,255,.08); --stroke:rgba(255,255,255,.09);
+  --grad:linear-gradient(110deg,var(--a1),var(--a2) 45%,var(--a3));
+  --radius:20px; --display:Sora,Inter,"Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+::selection{background:rgba(90,169,255,.35)}
 
-  /* ---------- Toolbar (screen only) ---------- */
-  .toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);
-    backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
-  .toolbar-inner{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px}
-  .brand{font-weight:800;letter-spacing:.06em;color:var(--navy);white-space:nowrap}
-  .nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
-  .nav::-webkit-scrollbar{display:none}
-  .nav a{font-size:13px;color:var(--muted);padding:6px 10px;border-radius:6px;white-space:nowrap}
-  .nav a:hover,.nav a.active{background:var(--tint);color:var(--navy);text-decoration:none}
-  .actions{display:flex;gap:8px}
-  .btn{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 inherit;font-family:inherit;
-    border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--navy);transition:.15s}
-  .btn svg{width:15px;height:15px}
-  .btn-primary{background:var(--navy);color:#fff}
-  .btn-primary:hover{background:var(--navy-dark);text-decoration:none}
-  .btn-ghost{background:#fff;color:var(--navy)}
-  .btn-ghost:hover{background:var(--tint);text-decoration:none}
+/* ---------- Ambient background ---------- */
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;mix-blend-mode:screen;will-change:transform}
+.b1{width:55vw;height:55vw;left:-15vw;top:-20vw;background:radial-gradient(circle,#1b4c7d,transparent 65%);animation:drift1 22s ease-in-out infinite alternate}
+.b2{width:45vw;height:45vw;right:-12vw;top:10vh;background:radial-gradient(circle,#4c3fb8,transparent 65%);animation:drift2 26s ease-in-out infinite alternate}
+.b3{width:40vw;height:40vw;left:30vw;bottom:-20vw;background:radial-gradient(circle,#0f7d72,transparent 65%);animation:drift3 30s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(18vw,22vh) scale(1.15)}}
+@keyframes drift2{to{transform:translate(-20vw,30vh) scale(.9)}}
+@keyframes drift3{to{transform:translate(-15vw,-35vh) scale(1.2)}}
+.grid{position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 20%,transparent 75%)}
+#net{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.noise{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.06;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.cursor-glow{position:fixed;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:-1;left:0;top:0;
+  background:radial-gradient(circle,rgba(90,169,255,.12),transparent 60%);transform:translate(-50%,-50%)}
 
-  /* ---------- Layout ---------- */
-  .wrap{max-width:1100px;margin:28px auto 60px;padding:0 20px;display:grid;
-    grid-template-columns:260px 1fr;gap:24px;align-items:start}
-  .side{position:sticky;top:76px;display:flex;flex-direction:column;gap:16px}
-  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
-  .card h4{margin:0 0 10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-  .stat{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
-  .stat:last-child{border-bottom:0}
-  .stat b{color:var(--navy);font-size:15px;text-align:right;margin-left:10px}
-  .search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px}
-  .search:focus{outline:2px solid rgba(27,76,125,.25);border-color:var(--navy)}
-  .hint{font-size:12px;color:var(--muted);margin-top:8px}
-  .chips-s{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-  .chip-s{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;cursor:pointer;color:var(--ink)}
-  .chip-s:hover,.chip-s.on{border-color:var(--navy);color:var(--navy);background:var(--tint)}
+/* ---------- Loader ---------- */
+.loader{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center;transition:opacity .6s .1s,visibility .6s .1s}
+.loader.done{opacity:0;visibility:hidden}
+.loader .lm{font-family:var(--display);font-weight:800;font-size:56px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;animation:pulseScale 1s ease-in-out infinite alternate;text-align:center}
+.loader .bar{width:140px;height:2px;background:var(--stroke);margin:18px auto 0;overflow:hidden;border-radius:2px}
+.loader .bar i{display:block;height:100%;width:40%;background:var(--grad);animation:load 1s ease-in-out infinite}
+@keyframes load{from{transform:translateX(-100%)}to{transform:translateX(260%)}}
+@keyframes pulseScale{to{transform:scale(1.06);filter:brightness(1.2)}}
 
-  /* ---------- Paper (the resume) ---------- */
-  .paper{background:var(--paper);border:1px solid var(--line);border-radius:12px;
-    box-shadow:0 10px 30px rgba(20,40,70,.07);padding:48px 56px}
-  header.top{text-align:center;padding-bottom:14px;border-bottom:3px solid var(--navy);margin-bottom:6px}
-  header.top h1{margin:0;font-size:34px;letter-spacing:.14em;color:var(--navy);font-weight:800}
-  .tagline{margin:8px 0 10px;font-weight:700;font-size:13.5px;letter-spacing:.06em;color:var(--ink)}
-  .tagline span{color:var(--navy);margin:0 6px}
-  .contact{font-size:13.5px;color:var(--muted);display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px}
-  .contact a,.contact span{display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
-  .contact svg{width:14px;height:14px;color:var(--navy)}
-  .copy{border:0;background:none;color:var(--navy);cursor:pointer;font-size:11px;padding:0 2px;opacity:.7}
-  .copy:hover{opacity:1}
+/* ---------- Nav ---------- */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--grad);z-index:60;box-shadow:0 0 12px var(--a1)}
+.nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;
+  padding:7px 7px 7px 16px;border-radius:999px;background:rgba(10,20,38,.6);border:1px solid var(--stroke);
+  backdrop-filter:blur(16px) saturate(1.5);-webkit-backdrop-filter:blur(16px) saturate(1.5);
+  box-shadow:0 10px 40px rgba(0,0,0,.35);width:max-content;max-width:calc(100vw - 24px);transition:transform .35s}
+.nav.hide{transform:translate(-50%,-140%)}
+.logo{font-family:var(--display);font-weight:800;letter-spacing:.04em;margin-right:8px;white-space:nowrap}
+.logo span{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:2px}
+.links a{font-size:13.5px;color:var(--muted);padding:8px 13px;border-radius:999px;transition:.2s;white-space:nowrap}
+.links a:hover{color:var(--ink);background:var(--glass2)}
+.links a.active{color:var(--ink);background:rgba(90,169,255,.16)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:11px 20px;
+  font-weight:600;font-size:14px;cursor:pointer;border:1px solid var(--stroke);background:var(--glass);transition:background .25s,border-color .25s,box-shadow .25s;overflow:hidden;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex:none}
+.btn:hover{background:var(--glass2);border-color:rgba(255,255,255,.2)}
+.btn-grad{background:var(--grad);border:0;color:#06101f;box-shadow:0 8px 28px rgba(90,169,255,.35)}
+.btn-grad:hover{background:var(--grad);box-shadow:0 10px 36px rgba(139,123,255,.55)}
+.btn-grad::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.5s 2s infinite}
+@keyframes shine{0%,60%{transform:translateX(-120%)}100%{transform:translateX(120%)}}
+.nav .btn{padding:9px 16px;font-size:13px}
+.menu-btn{display:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--stroke);background:var(--glass);cursor:pointer;place-items:center}
+.menu-btn span,.menu-btn span::before,.menu-btn span::after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:.3s}
+.menu-btn span::before,.menu-btn span::after{content:"";position:absolute;left:0}
+.menu-btn span::before{top:-5px}.menu-btn span::after{top:5px}
+.open .menu-btn span{background:transparent}
+.open .menu-btn span::before{top:0;transform:rotate(45deg)}
+.open .menu-btn span::after{top:0;transform:rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:45;background:rgba(6,13,26,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;opacity:0;visibility:hidden;transition:.35s}
+.drawer.open{opacity:1;visibility:visible}
+.drawer a{font-family:var(--display);font-size:28px;font-weight:700;color:var(--muted);padding:6px 16px;transform:translateY(16px);opacity:0;transition:.4s}
+.drawer.open a{transform:none;opacity:1}
+.drawer a:hover{color:var(--ink)}
 
-  section{margin-top:22px;scroll-margin-top:80px}
-  section > h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-weight:800;
-    margin:0 0 10px;padding-bottom:5px;border-bottom:1px solid var(--navy)}
-  p{margin:0}
-  .summary{text-align:justify}
+/* ---------- Layout ---------- */
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+section{position:relative;padding:110px 0 30px;scroll-margin-top:20px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--a1)}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--grad);border-radius:2px}
+h2.title{font-family:var(--display);font-size:clamp(30px,4.4vw,52px);line-height:1.08;margin:14px 0 14px;letter-spacing:-.02em;font-weight:700}
+.gt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:17px;max-width:680px;margin:0}
 
-  .skills{display:flex;flex-wrap:wrap;gap:7px}
-  .skill{font-size:13px;background:var(--tint);color:var(--navy);border:1px solid #d7e3ef;border-radius:6px;padding:4px 10px;cursor:pointer;transition:.15s}
-  .skill:hover,.skill.on{background:var(--navy);color:#fff;border-color:var(--navy)}
-  .bul{display:none}
+/* ---------- Hero ---------- */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .9fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 10px;border-radius:999px;background:var(--glass);border:1px solid var(--stroke);font-size:13px;color:var(--muted)}
+.dot{width:9px;height:9px;border-radius:50%;background:#35d07f;box-shadow:0 0 0 0 rgba(53,208,127,.6);animation:ping 2s infinite;display:inline-block}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(53,208,127,0)}100%{box-shadow:0 0 0 0 rgba(53,208,127,0)}}
+.name{font-family:var(--display);font-weight:800;font-size:clamp(56px,9vw,118px);line-height:.95;letter-spacing:-.035em;margin:22px 0 14px}
+.name .line{display:block;overflow:hidden;padding-bottom:.06em}
+.name .ch{display:inline-block;transform:translateY(110%);opacity:0}
+.loaded .name .ch{animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i) * 45ms + .15s)}
+@keyframes rise{to{transform:none;opacity:1}}
+.name .l2 .ch{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role-line{font-size:clamp(18px,2.3vw,26px);font-weight:600;min-height:1.6em;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.role-line .static{color:var(--muted);font-weight:500}
+#type{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.caret{display:inline-block;width:3px;height:1.1em;background:var(--a3);border-radius:2px;animation:blink 1s steps(2) infinite;vertical-align:-3px;margin-left:2px}
+@keyframes blink{50%{opacity:0}}
+.hero p.sub{color:var(--muted);font-size:17.5px;max-width:600px;margin:18px 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:14px}
+.meta a{display:inline-flex;align-items:center;gap:8px;transition:color .2s}
+.meta a:hover{color:var(--ink)}
+.meta svg{width:16px;height:16px;color:var(--a1)}
+.fade-in{opacity:0;transform:translateY(20px)}
+.loaded .fade-in{animation:fadeUp .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:var(--d,0s)}
+@keyframes fadeUp{to{opacity:1;transform:none}}
 
-  .job{position:relative;padding:12px 0 12px 22px;border-left:2px solid var(--line);margin-left:6px}
-  .job::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;
-    background:#fff;border:2px solid var(--navy)}
-  .job.current::before{background:var(--navy)}
-  .job-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;cursor:pointer;user-select:none}
-  .org{font-weight:800;color:var(--ink);letter-spacing:.02em}
-  .loc{color:var(--muted);font-weight:500}
-  .role{font-weight:700;color:var(--navy);margin-top:1px}
-  .dates{font-size:13px;color:var(--muted);white-space:nowrap;font-weight:600}
-  .badge{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#e5f3ea;color:#1f7a45;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
-  .toggle{width:18px;height:18px;flex:none;color:var(--muted);transition:transform .2s;margin-left:6px;vertical-align:-3px}
-  .job.collapsed .toggle{transform:rotate(-90deg)}
-  .job ul{margin:6px 0 0;padding-left:18px}
-  .job.collapsed ul{display:none}
-  .job li{margin:3px 0}
-  .job li::marker{color:var(--navy)}
-  .sep{color:var(--navy);margin:0 6px;font-weight:400}
+.orbit-wrap{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto;perspective:900px}
+.card3d{position:absolute;inset:9%;border-radius:32px;background:linear-gradient(150deg,rgba(255,255,255,.10),rgba(255,255,255,.02));
+  border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.15);
+  display:grid;place-items:center;transform-style:preserve-3d;transition:transform .2s ease-out}
+.ring{position:absolute;inset:6%;animation:spin 28s linear infinite}
+.ring text{font:600 11.5px Inter,sans-serif;letter-spacing:.32em;fill:rgba(232,238,246,.6);text-transform:uppercase}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mono{position:relative;width:46%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;transform:translateZ(60px);
+  background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.25),transparent 45%),var(--grad);box-shadow:0 20px 60px rgba(90,169,255,.4)}
+.mono span{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,64px);color:#06101f;letter-spacing:-.03em}
+.mono::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:1px dashed rgba(255,255,255,.25);animation:spin 18s linear infinite reverse}
+.float{position:absolute;z-index:2;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:14px;font-size:12.5px;font-weight:600;
+  background:rgba(12,24,44,.78);border:1px solid var(--stroke);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 12px 30px rgba(0,0,0,.35);
+  animation:bob 6s ease-in-out infinite;white-space:nowrap}
+.float i{width:8px;height:8px;border-radius:50%;flex:none}
+.f1{top:4%;left:-4%}.f2{top:44%;right:-8%;animation-delay:-2s}.f3{bottom:3%;left:6%;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.scroll-hint{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--dim);font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+.mouse{width:22px;height:34px;border:2px solid var(--dim);border-radius:12px;position:relative}
+.mouse::after{content:"";position:absolute;left:50%;top:6px;width:3px;height:7px;background:var(--a1);border-radius:2px;transform:translateX(-50%);animation:wheel 1.6s infinite}
+@keyframes wheel{to{transform:translate(-50%,12px);opacity:0}}
 
-  .simple{margin:0;padding:0;list-style:none}
-  .simple li{padding:5px 0;border-bottom:1px dashed var(--line)}
-  .simple li:last-child{border-bottom:0}
-  .muted{color:var(--muted)}
+/* ---------- Marquee ---------- */
+.marquee{border-block:1px solid var(--stroke);background:rgba(255,255,255,.02);overflow:hidden;padding:18px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:44px;width:max-content;animation:marq 40s linear infinite}
+.track span{font-family:var(--display);font-size:20px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:44px;white-space:nowrap}
+.track span::after{content:"✦";color:var(--a2);font-size:14px}
+@keyframes marq{to{transform:translateX(-50%)}}
 
-  mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
-  .dim{opacity:.35;transition:opacity .2s}
-  .exp-tools{float:right;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none}
-  .exp-tools button{border:0;background:none;color:var(--navy);cursor:pointer;font:inherit;padding:0 4px}
+/* ---------- Glass cards ---------- */
+.glass{position:relative;background:var(--glass);border:1px solid var(--stroke);border-radius:var(--radius);overflow:hidden;
+  transition:border-color .3s,background .3s}
+.glass::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;
+  background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(90,169,255,.14),transparent 45%)}
+.glass:hover::before{opacity:1}
+.glass:hover{border-color:rgba(255,255,255,.18)}
 
-  footer.pfoot{margin-top:30px;padding-top:10px;border-top:1px solid var(--line);text-align:center;font-size:11.5px;color:var(--muted);letter-spacing:.06em}
-  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;
-    padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:.25s;pointer-events:none}
-  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px}
+.stat{padding:24px 20px}
+.stat .num{font-family:var(--display);font-size:clamp(34px,3.6vw,46px);font-weight:700;line-height:1;letter-spacing:-.02em}
+.stat .lbl{color:var(--muted);font-size:13.5px;margin-top:10px}
 
-  /* ---------- Animations ---------- */
-  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-  @keyframes drawLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(27,76,125,.45)}70%{box-shadow:0 0 0 9px rgba(27,76,125,0)}100%{box-shadow:0 0 0 0 rgba(27,76,125,0)}}
-  @keyframes letters{from{letter-spacing:.5em;opacity:0}to{letter-spacing:.14em;opacity:1}}
-  header.top{position:relative;border-bottom-color:transparent}
-  header.top::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--navy);transform-origin:center;animation:drawLine .9s .35s cubic-bezier(.2,.7,.2,1) both}
-  header.top h1{animation:letters 1s cubic-bezier(.2,.7,.2,1) both}
-  .tagline{animation:fadeUp .7s .3s both}
-  .contact{animation:fadeUp .7s .45s both}
-  .side .card{animation:fadeUp .7s both}
-  .side .card:nth-child(2){animation-delay:.15s}
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
-  .reveal.in{opacity:1;transform:none}
-  .job.current::before{animation:pulse 2.2s infinite}
-  .job{transition:background .2s}
-  .job:hover{background:linear-gradient(90deg,var(--tint),transparent 80%)}
-  .job:hover::before{transform:scale(1.15)}
-  .job::before{transition:transform .2s}
-  .job ul{overflow:hidden}
-  .skill{transform:translateY(0)}
-  .skill:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(27,76,125,.18)}
-  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(27,76,125,.22)}
-  .progress{position:fixed;top:0;left:0;height:3px;background:var(--navy);width:0;z-index:20;transition:width .1s linear}
-  @media (prefers-reduced-motion:reduce){
-    *,*::before,*::after{animation:none!important;transition:none!important}
-    .reveal{opacity:1;transform:none}
-  }
+.about-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}
+.about-text{padding:34px;font-size:18px;line-height:1.75;color:#cfdae7}
+.about-text b{color:var(--ink);font-weight:600;background:linear-gradient(transparent 62%,rgba(90,169,255,.28) 0);padding:0 2px}
+.seek{padding:30px}
+.seek h3{margin:0 0 6px;font-family:var(--display);font-size:20px}
+.seek p{color:var(--muted);margin:0 0 18px;font-size:14.5px}
+.seek ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.seek li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.035);border:1px solid var(--stroke);font-weight:600;font-size:15px;transition:.3s}
+.seek li:hover{transform:translateX(6px);border-color:rgba(90,169,255,.4)}
+.seek li i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:var(--grad);color:#06101f;font-style:normal;font-size:14px;flex:none}
 
-  @media (max-width:900px){
-    .wrap{grid-template-columns:1fr}
-    .side{position:static;order:2}
-    .paper{padding:30px 22px}
-    header.top h1{font-size:27px}
-    .job-head{flex-direction:column;gap:0}
-    .nav{display:none}
-    .toolbar-inner{padding:10px 14px}
-    .brand{flex:1}
-  }
-  @media (max-width:560px){
-    body{font-size:14.5px}
-    .summary{text-align:left}
-    .skill{font-size:12.5px;padding:4px 8px}
-    .wrap{margin:14px auto 40px;padding:0 10px;gap:14px}
-    .paper{padding:24px 16px;border-radius:10px}
-    header.top h1{font-size:23px}
-    .tagline{font-size:11.5px;line-height:1.7}
-    .tagline span{margin:0 3px}
-    .contact{flex-direction:column;align-items:center;gap:6px}
-    .btn{padding:9px 11px}
-    .btn-ghost{display:none}
-    .btn .lbl-long{display:none}
-    .job{padding-left:16px;margin-left:4px}
-    .org{font-size:14px}
-    .sep{margin:0 4px}
-    .exp-tools{float:none;display:block;margin-top:4px}
-    .simple li .sep{display:none}
-    .simple li b,.simple li .muted{display:block}
-  }
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.skill-card{padding:28px}
+.skill-card .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;margin-bottom:16px;border:1px solid var(--stroke);background:rgba(255,255,255,.04)}
+.skill-card .ic svg{width:22px;height:22px}
+.skill-card h3{font-family:var(--display);margin:0 0 16px;font-size:19px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{cursor:pointer;padding:8px 13px;border-radius:999px;font-size:13.5px;font-weight:500;background:rgba(255,255,255,.04);border:1px solid var(--stroke);color:#cfdae7;transition:.25s}
+.chip:hover{border-color:var(--a1);color:var(--ink);transform:translateY(-2px);box-shadow:0 6px 18px rgba(90,169,255,.2)}
+.chip.on{background:var(--grad);color:#06101f;border-color:transparent;font-weight:600}
+.tech{margin-top:18px;padding:26px 28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.tech h3{font-family:var(--display);margin:0;font-size:17px;white-space:nowrap}
+.tech .chip{cursor:default}
+.hint-bar{margin-top:16px;color:var(--dim);font-size:13.5px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hint-bar button{border:1px solid var(--stroke);background:none;color:var(--a1);border-radius:999px;padding:4px 12px;cursor:pointer;font-size:12.5px;display:none}
+.hint-bar.active button{display:inline-block}
 
-  /* ---------- Print / PDF: mirrors the original Word layout ---------- */
-  @page{size:A4;margin:12mm 14mm 14mm}
-  @media print{
-    body{background:#fff;font-size:9.8pt;line-height:1.32}
-    .reveal{opacity:1!important;transform:none!important}
-    header.top::after{display:none}
-    header.top{border-bottom-color:var(--navy)!important}
-    *,*::before,*::after{animation:none!important;transition:none!important}
-    .progress,.toolbar,.side,.copy,.exp-tools,.toggle,.toast,.badge{display:none!important}
-    .wrap{display:block;margin:0;padding:0;max-width:none}
-    .paper{border:0;box-shadow:none;border-radius:0;padding:0}
-    header.top{padding-bottom:8px;border-bottom-width:2px}
-    header.top h1{font-size:22pt}
-    .tagline{font-size:9.5pt;margin:5px 0 5px}
-    .contact{font-size:9.5pt}
-    .contact svg{display:none}
-    .contact span+span::before,.contact a+span::before,.contact span+a::before{content:"|";color:var(--navy);margin-right:8px}
-    section{margin-top:9px}
-    section > h2{font-size:10.5pt;margin-bottom:6px;padding-bottom:3px}
-    .skills{display:block}
-    .skill{display:inline;background:none;border:0;padding:0;color:var(--ink);font-size:10pt}
-    .bul{display:inline;color:var(--navy);margin:0 4px}
-    .job{border:0;margin:0;padding:4px 0 2px;break-inside:avoid}
-    .job::before{display:none}
-    .job.collapsed ul{display:block}
-    .job ul{margin-top:3px}
-    .job li{margin:1.5px 0}
-    .dates{font-size:9.5pt}
-    .simple li{border:0;padding:2px 0}
-    mark{background:none}
-    .dim{opacity:1}
-    a{color:inherit}
-    footer.pfoot{display:none}
-    .job-head{display:flex!important;flex-direction:row!important;align-items:flex-end}
-  }
+.gantt{margin-top:40px;padding:28px 28px 22px}
+.g-axis{display:flex;justify-content:space-between;margin-left:var(--lw);color:var(--dim);font-size:12px;border-bottom:1px solid var(--stroke);padding-bottom:8px;margin-bottom:10px}
+.g-row{display:flex;align-items:center;height:34px}
+.g-lbl{width:var(--lw);flex:none;font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:14px}
+.g-lane{position:relative;flex:1;height:100%;background-image:linear-gradient(90deg,var(--stroke) 1px,transparent 1px);background-size:calc(100% / 14) 100%}
+.g-bar{position:absolute;top:8px;height:18px;border-radius:6px;transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1);cursor:pointer}
+.in .g-bar{transform:scaleX(1)}
+.g-bar:hover{filter:brightness(1.25);box-shadow:0 0 18px currentColor}
+.g-bar.now::after{content:"";position:absolute;right:-4px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#fff;box-shadow:0 0 10px #fff}
+.tip{position:fixed;z-index:70;pointer-events:none;padding:10px 13px;border-radius:12px;background:rgba(10,20,38,.95);border:1px solid var(--stroke);font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.4);opacity:0;transition:opacity .15s;max-width:260px}
+.tip b{display:block;font-size:13.5px}
+.tip span{color:var(--muted)}
+.legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:12.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:30px}
+.filter{padding:9px 16px;border-radius:999px;border:1px solid var(--stroke);background:var(--glass);cursor:pointer;font-size:13.5px;font-weight:600;color:var(--muted);transition:.25s}
+.filter:hover{color:var(--ink)}
+.filter.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.timeline{position:relative;margin-top:40px}
+.timeline::before,.t-fill{content:"";position:absolute;left:50%;top:0;width:2px;margin-left:-1px;background:var(--stroke);bottom:0;border-radius:2px}
+.t-fill{background:var(--grad);bottom:auto;height:0;box-shadow:0 0 14px var(--a1)}
+.t-item{position:relative;width:50%;padding:0 46px 34px 0}
+.t-item.right{margin-left:50%;padding:0 0 34px 46px}
+.t-item::before{content:"";position:absolute;top:30px;right:-8px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--c);z-index:1;box-shadow:0 0 16px var(--c)}
+.t-item.right::before{right:auto;left:-8px}
+.t-item.gone{display:none}
+@media (min-width:721px){.t-item.shift{margin-top:-120px}}
+.job{padding:26px 26px 22px}
+.job-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.when{font-size:12.5px;font-weight:700;letter-spacing:.06em;color:var(--c);text-transform:uppercase}
+.when .dur{color:var(--dim);margin-left:6px;text-transform:none;letter-spacing:0;font-weight:500}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.08em;color:#35d07f;background:rgba(53,208,127,.12);padding:4px 9px;border-radius:999px;text-transform:uppercase}
+.live .dot{width:6px;height:6px}
+.job h3{font-family:var(--display);font-size:21px;margin:10px 0 2px;line-height:1.25}
+.job .org{color:var(--muted);font-size:14.5px;font-weight:500}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0 4px}
+.tag{font-size:11.5px;font-weight:600;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--stroke);color:#cfdae7}
+.job ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.job li{position:relative;padding-left:20px;color:#c3cfdd;font-size:14.8px;line-height:1.6;transition:opacity .3s}
+.job li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--c);transform:rotate(45deg)}
+.job li.more{display:none}
+.job.expanded li.more{display:block;animation:fadeUp .5s both}
+.toggle{margin-top:14px;background:none;border:0;color:var(--c);font-weight:600;font-size:13.5px;cursor:pointer;padding:0;display:inline-flex;align-items:center;gap:6px}
+.toggle svg{width:14px;height:14px;transition:transform .3s}
+.job.expanded .toggle svg{transform:rotate(180deg)}
+mark{background:rgba(255,210,122,.25);color:var(--gold);border-radius:3px;padding:0 2px}
+.dimmed{opacity:.28}
+
+.duo{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:40px}
+.feature{padding:34px;background:linear-gradient(140deg,rgba(62,224,197,.12),rgba(139,123,255,.08) 60%,rgba(255,255,255,.02))}
+.feature .big{font-family:var(--display);font-size:64px;font-weight:800;line-height:1;margin:16px 0 4px}
+.feature h3{font-family:var(--display);font-size:22px;margin:16px 0 4px}
+.feature p{color:#c3cfdd;margin:12px 0 0}
+.stack{display:grid;gap:18px}
+.mini{padding:22px 24px;display:flex;gap:16px;align-items:flex-start}
+.mini .ic{width:44px;height:44px;flex:none;border-radius:13px;display:grid;place-items:center;background:var(--grad);color:#06101f}
+.mini .ic svg{width:21px;height:21px}
+.mini h4{margin:0;font-size:16px;font-family:var(--display)}
+.mini p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.mini .yr{font-weight:700;color:var(--a1);font-size:13px;margin-top:6px}
+
+.contact{padding:120px 0 60px;text-align:center}
+.contact .title{font-size:clamp(36px,6.5vw,84px);margin-bottom:18px}
+.contact .lead{margin:0 auto 34px}
+.contact .cta{justify-content:center}
+.c-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:50px;text-align:left}
+.c-card{padding:22px;display:flex;gap:14px;align-items:center;cursor:pointer}
+.c-card .ic{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--stroke);background:rgba(255,255,255,.04);flex:none}
+.c-card .ic svg{width:19px;height:19px;color:var(--a1)}
+.c-card small{display:block;color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.c-card b{font-weight:600;font-size:15px;word-break:break-all}
+footer.site{border-top:1px solid var(--stroke);padding:26px 0;color:var(--dim);font-size:13px}
+footer.site .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.toast{position:fixed;bottom:26px;left:50%;transform:translate(-50%,30px);padding:12px 18px;border-radius:12px;background:var(--ink);color:var(--bg);font-weight:600;font-size:14px;opacity:0;transition:.3s;z-index:80;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;z-index:40;display:grid;place-items:center;cursor:pointer;
+  background:rgba(10,20,38,.75);border:1px solid var(--stroke);backdrop-filter:blur(10px);opacity:0;transform:translateY(20px);transition:.3s;pointer-events:none}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:18px;height:18px}
+
+.rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1020px){
+  .links{display:none}
+  .menu-btn{display:grid}
+  .nav{left:12px;right:12px;transform:none;width:auto;justify-content:space-between}
+  .nav.hide{transform:translateY(-140%)}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .orbit-wrap{max-width:360px;order:-1}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .about-grid,.duo{grid-template-columns:1fr}
+  .skills-grid{grid-template-columns:1fr 1fr}
+  .skills-grid .skill-card:last-child{grid-column:1 / -1}
+}
+@media (max-width:720px){
+  body{font-size:15px}
+  .container{padding:0 18px}
+  section{padding:80px 0 20px}
+  .hero{padding:96px 0 70px}
+  .orbit-wrap{max-width:280px}
+  .float{font-size:11px;padding:7px 10px}
+  .f1{left:-4%}.f2{right:-8%;top:68%}.f3{bottom:-2%}
+  .scroll-hint{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats .stat:last-child{grid-column:1 / -1}
+  .skills-grid{grid-template-columns:1fr}
+  .about-text{padding:24px;font-size:16.5px}
+  .seek,.skill-card,.feature{padding:24px}
+  .gantt{padding:20px 14px 16px;--lw:92px!important}
+  .g-lbl{font-size:11px;padding-right:8px}
+  .g-axis span:nth-child(even){visibility:hidden}
+  .timeline::before,.t-fill{left:10px}
+  .t-item,.t-item.right{width:100%;margin-left:0;padding:0 0 22px 34px}
+  .t-item::before,.t-item.right::before{left:2px;right:auto;top:28px}
+  .job{padding:20px 18px 18px}
+  .job h3{font-size:19px}
+  .c-cards{grid-template-columns:1fr}
+  .cta .btn{flex:1 1 auto}
+  .nav .btn .lbl{display:none}
+  .nav .btn{padding:10px 12px}
+  .tech{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+  .rv,.name .ch,.fade-in{opacity:1;transform:none}
+}
+
+/* =========================================================
+   PRINT / PDF — a designed two-column resume
+   ========================================================= */
+.pdoc{display:none}
+@page{size:A4;margin:12mm 0 13mm}
+@page :first{margin-top:0}
+@media print{
+  html,body{background:#fff!important;color:#25303b;font-size:9.3pt}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  body > *:not(.pdoc){display:none!important}
+  .pdoc{display:block;font-family:Inter,"Segoe UI",Arial,sans-serif;line-height:1.42;color:#2b3642}
+  .pdoc *{animation:none!important;transition:none!important}
+
+  .ph{position:relative;overflow:hidden;background:linear-gradient(118deg,#0a1b33 0%,#143a63 55%,#1d5a8c 100%);color:#fff;padding:10mm 14mm 8.5mm;display:flex;align-items:center;gap:7mm}
+  .ph::before{content:"";position:absolute;right:-22mm;top:-30mm;width:85mm;height:85mm;border-radius:50%;background:radial-gradient(circle,rgba(139,123,255,.45),transparent 65%)}
+  .ph::after{content:"";position:absolute;right:30mm;bottom:-40mm;width:70mm;height:70mm;border-radius:50%;background:radial-gradient(circle,rgba(62,224,197,.32),transparent 65%)}
+  .pm{position:relative;z-index:1;flex:none;width:22mm;height:22mm;border-radius:50%;display:grid;place-items:center;
+      background:linear-gradient(135deg,#5aa9ff,#8b7bff 55%,#3ee0c5);box-shadow:0 0 0 1.2mm rgba(255,255,255,.12)}
+  .pm span{font-family:Sora,Inter,sans-serif;font-weight:800;font-size:19pt;color:#0a1b33;letter-spacing:-.02em}
+  .pi{position:relative;z-index:1;flex:1}
+  .ph h1{margin:0;font-family:Sora,Inter,sans-serif;font-size:27pt;font-weight:800;letter-spacing:-.01em;line-height:1}
+  .ph .tg{margin:2.6mm 0 3.6mm;font-size:8.4pt;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#a9d0ff}
+  .ph .tg b{color:#5eead4;margin:0 2mm;font-weight:700}
+  .ct{display:flex;flex-wrap:wrap;gap:2mm 6mm;font-size:8.7pt;color:#e3edf8}
+  .ct span{display:inline-flex;align-items:center;gap:1.6mm}
+  .ct svg{width:3.4mm;height:3.4mm;color:#7cc4ff}
+
+  .pbody{display:grid;grid-template-columns:1fr 61mm;gap:7mm;padding:7mm 14mm 0}
+  .pdoc h2{display:flex;align-items:center;gap:2.5mm;margin:0 0 3mm;font-size:9pt;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#143a63}
+  .pdoc h2::before{content:"";width:5mm;height:1.1mm;border-radius:1mm;background:linear-gradient(90deg,#5aa9ff,#8b7bff)}
+  .pdoc h2::after{content:"";flex:1;height:.25mm;background:#d9e3ee}
+  .psec{margin-bottom:5.5mm}
+  .psum{margin:0;color:#3a4654;font-size:9.4pt;line-height:1.55}
+
+  .pjob{position:relative;padding:0 0 3.2mm 5mm;border-left:.4mm solid #dbe5ef;margin-left:1.2mm}
+  .pjh,.porg{break-after:avoid}
+  .pjob li{break-inside:avoid}
+  .pdoc h2{break-after:avoid}
+  .pjob:last-child{padding-bottom:0}
+  .pjob::before{content:"";position:absolute;left:-1.55mm;top:1.1mm;width:2.7mm;height:2.7mm;border-radius:50%;background:#fff;border:.5mm solid var(--pc,#1d5a8c)}
+  .pjob.cur::before{background:var(--pc,#1d5a8c)}
+  .pjh{display:flex;justify-content:space-between;align-items:baseline;gap:3mm}
+  .prole{font-family:Sora,Inter,sans-serif;font-weight:700;font-size:10.4pt;color:#0f2847}
+  .pdate{flex:none;font-size:7.6pt;font-weight:700;color:#1d5a8c;background:#e9f2fc;border-radius:3mm;padding:.6mm 2.4mm;letter-spacing:.02em}
+  .porg{font-size:8.8pt;font-weight:600;color:#5c6c7d;margin-top:.4mm}
+  .porg em{font-style:normal;color:#8a98a8;font-weight:500}
+  .pjob ul{margin:1.6mm 0 0;padding:0;list-style:none}
+  .pjob li{position:relative;padding-left:3.6mm;margin:.7mm 0;font-size:8.8pt;color:#36424f}
+  .pjob li::before{content:"";position:absolute;left:.3mm;top:1.75mm;width:1.4mm;height:1.4mm;border-radius:.3mm;background:var(--pc,#1d5a8c);transform:rotate(45deg)}
+
+  .pside .card{background:#f3f7fb;border:.25mm solid #e1e9f2;border-radius:3mm;padding:4.2mm 4.2mm 3.4mm;margin-bottom:4.5mm;break-inside:avoid}
+  .pside h2{font-size:8.4pt;margin-bottom:2.6mm}
+  .pside h2::after{display:none}
+  .pills{display:block;line-height:1}
+  .pills span{display:inline-block;margin:0 1mm 1.4mm 0;line-height:1.3;font-size:7.8pt;font-weight:600;color:#1d4a76;background:#fff;border:.25mm solid #d3e0ee;border-radius:3mm;padding:.7mm 2.3mm}
+  .pills.dark span{background:#143a63;color:#fff;border-color:#143a63}
+  .grp{font-size:7.2pt;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7a8a9b;margin:2.4mm 0 1.4mm}
+  .grp:first-of-type{margin-top:0}
+  .pedu{margin:0 0 2.8mm}
+  .pedu:last-child{margin:0}
+  .pedu b{display:block;font-size:8.9pt;color:#0f2847;line-height:1.3}
+  .pedu span{display:block;font-size:8pt;color:#5c6c7d;line-height:1.35;margin-top:.5mm}
+  .pedu i{font-style:normal;display:inline-block;margin-top:.8mm;font-size:7.6pt;font-weight:700;color:#1d5a8c}
+  .pseek{list-style:none;margin:0;padding:0}
+  .pseek li{display:flex;align-items:center;gap:2mm;font-size:8.7pt;font-weight:600;color:#1d3550;padding:1mm 0}
+  .pseek li::before{content:"→";color:#8b7bff;font-weight:800}
+  .pcomm b{display:block;font-family:Sora,Inter,sans-serif;font-size:9.2pt;color:#0f2847}
+  .pcomm .r{font-size:8pt;color:#5c6c7d;font-weight:600}
+  .pcomm .d{display:inline-block;margin:1mm 0 1.4mm;font-size:7.6pt;font-weight:700;color:#0f7d72;background:#dcf5f0;border-radius:3mm;padding:.5mm 2.2mm}
+  .pcomm p{margin:0 0 1.2mm;font-size:8.2pt;color:#3a4654;line-height:1.45}
+  .pearly{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+  .pearly div{background:#f3f7fb;border:.25mm solid #e1e9f2;border-radius:2.4mm;padding:2.6mm 3mm}
+  .pearly b{display:block;font-family:Sora,Inter,sans-serif;font-size:9.4pt;color:#0f2847}
+  .pearly span{display:block;font-size:8.2pt;color:#5c6c7d}
+  .pearly i{font-style:normal;font-size:7.6pt;font-weight:700;color:#1d5a8c}
+  .stats-p{display:grid;grid-template-columns:1fr 1fr;gap:2mm}
+  .stats-p div{background:#fff;border:.25mm solid #e1e9f2;border-radius:2.4mm;padding:2.2mm 2.6mm}
+  .stats-p b{display:block;font-family:Sora,Inter,sans-serif;font-size:13pt;line-height:1.1;color:#143a63}
+  .stats-p span{font-size:7.2pt;color:#5c6c7d;line-height:1.25;display:block;margin-top:.4mm}
+}
 </style>
 </head>
 <body>
 
+<div class="loader" id="loader"><div><div class="lm">PT</div><div class="bar"><i></i></div></div></div>
+<div class="bg"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
+<div class="grid"></div>
+<canvas id="net"></canvas>
+<div class="noise"></div>
+<div class="cursor-glow" id="glow"></div>
 <div class="progress" id="progress"></div>
-<div class="toolbar">
-  <div class="toolbar-inner">
-    <div class="brand">POOJA TIWARI</div>
-    <nav class="nav" id="nav">
-      <a href="#summary">Summary</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#leadership">Leadership</a>
-      <a href="#earlier">Earlier</a>
-      <a href="#education">Education</a>
-      <a href="#technology">Technology</a>
-    </nav>
-    <div class="actions">
-      <button class="btn btn-ghost" onclick="window.print()" title="Print or Save as PDF from the browser">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print</button>
-      <a class="btn btn-primary" href="Pooja_Tiwari_Resume.pdf" download>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span class="lbl-long">Download </span>PDF</a>
-    </div>
+
+<nav class="nav" id="nav">
+  <a href="#top" class="logo">Pooja<span>.</span></a>
+  <div class="links" id="links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#experience">Experience</a><a href="#impact">Impact</a><a href="#contact">Contact</a>
   </div>
+  <div style="display:flex;gap:6px;align-items:center">
+    <a class="btn btn-grad magnetic" href="Pooja_Tiwari_Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span class="lbl">Resume PDF</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span></button>
+  </div>
+</nav>
+<div class="drawer" id="drawer">
+  <a href="#about">About</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#experience">Experience</a><a href="#impact">Impact</a><a href="#contact">Contact</a>
 </div>
 
-<div class="wrap">
-  <aside class="side">
-    <div class="card">
-      <h4>At a glance</h4>
-      <div class="stat"><span>Working with Odoo since</span><b data-count="2018" data-from="2000">2018</b></div>
-      <div class="stat"><span>Odoo versions</span><b>9 – 16</b></div>
-      <div class="stat"><span>Organisations</span><b data-count="6">6</b></div>
-      <div class="stat"><span>Sectors</span><b>Health · Logistics · Edu · Energy</b></div>
-      <div class="stat"><span>Community work</span><b>Since 2013</b></div>
+<main id="top">
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill fade-in" style="--d:.05s"><span class="dot"></span>Open to opportunities · Mumbai, India</div>
+        <h1 class="name" aria-label="Pooja Tiwari"><span class="line l1" data-split>Pooja</span><span class="line l2" data-split>Tiwari</span></h1>
+        <div class="role-line fade-in" style="--d:.8s"><span class="static">Business Development ·</span><span><span id="type"></span><span class="caret"></span></span></div>
+        <p class="sub fade-in" style="--d:.95s">I bridge business and technology, combining hands-on Odoo ERP delivery with client relationships, partnerships and business development across healthcare, logistics, energy and education.</p>
+        <div class="cta fade-in" style="--d:1.1s">
+          <a class="btn btn-grad magnetic" href="Pooja_Tiwari_Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Download Resume</a>
+          <a class="btn magnetic" href="#experience">Explore my journey <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="meta fade-in" style="--d:1.25s">
+          <a href="mailto:poojatiwari62@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>poojatiwari62@gmail.com</a>
+          <a href="tel:+919699246594"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+91-9699-246-594</a>
+        </div>
+      </div>
+      <div class="orbit-wrap fade-in" style="--d:.5s" id="orbit">
+        <div class="card3d" id="card3d">
+          <svg class="ring" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="circ" d="M150,150 m-125,0 a125,125 0 1,1 250,0 a125,125 0 1,1 -250,0"/></defs>
+            <text><textPath href="#circ">Business Development • ERP &amp; Digital Solutions • Client Relationships • </textPath></text></svg>
+          <div class="mono"><span>PT</span></div>
+        </div>
+        <div class="float f1"><i style="background:var(--a1)"></i>Odoo 16 Enterprise</div>
+        <div class="float f2"><i style="background:var(--a3)"></i>Founder · Playlab India</div>
+        <div class="float f3"><i style="background:var(--a2)"></i>CSC channel BD</div>
+      </div>
     </div>
-    <div class="card">
-      <h4>Explore the resume</h4>
-      <input id="q" class="search" type="search" placeholder="Search e.g. CRM, migration, partners…" autocomplete="off">
-      <div class="chips-s" id="quick">
-        <button class="chip-s" data-q="Odoo">Odoo</button>
-        <button class="chip-s" data-q="business development">Business dev</button>
-        <button class="chip-s" data-q="partner">Partnerships</button>
-        <button class="chip-s" data-q="healthcare">Healthcare</button>
-        <button class="chip-s" data-q="requirement">Requirements</button>
-        <button class="chip-s" data-q="migration">Migration</button>
+    <a href="#about" class="scroll-hint"><div class="mouse"></div>Scroll</a>
+  </section>
+
+  <div class="marquee"><div class="track" id="track"></div></div>
+
+  <section id="about">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Professional summary</span>
+      <h2 class="title">Where <span class="gt">business needs</span><br>meet working systems.</h2></div>
+      <div class="stats">
+        <div class="glass stat rv"><div class="num"><span data-count="8">0</span><span class="gt">+</span></div><div class="lbl">Years with Odoo ERP (since 2018)</div></div>
+        <div class="glass stat rv" style="--d:.08s"><div class="num"><span data-count="6">0</span></div><div class="lbl">Organisations</div></div>
+        <div class="glass stat rv" style="--d:.16s"><div class="num"><span data-count="9">0</span><span class="gt">–</span><span data-count="16">0</span></div><div class="lbl">Odoo versions in project history</div></div>
+        <div class="glass stat rv" style="--d:.24s"><div class="num"><span data-count="4">0</span></div><div class="lbl">Sectors: healthcare, logistics, energy, education</div></div>
+        <div class="glass stat rv" style="--d:.32s"><div class="num"><span data-count="13">0</span><span class="gt">+</span></div><div class="lbl">Years in sports &amp; community work</div></div>
       </div>
-      <div class="hint" id="hint">Tip: click any core skill to highlight related experience.</div>
+      <div class="about-grid">
+        <div class="glass about-text rv">Business development and ERP professional with experience across <b>healthcare services</b>, <b>enterprise software</b>, business process improvement and <b>sports-led social impact</b>. Brings a combination of Odoo ERP knowledge, client and stakeholder coordination, business development support, proposal preparation and cross-functional execution. Experienced in <b>translating business requirements into practical workflows</b> across healthcare, logistics, education and operational environments.</div>
+        <div class="glass seek rv" style="--d:.1s">
+          <h3>What I'm looking for</h3>
+          <p>Seeking opportunities in:</p>
+          <ul><li><i>↗</i>Business Development</li><li><i>◎</i>Key Account Management</li><li><i>⬡</i>Enterprise Solutions</li><li><i>⇄</i>Strategic Partnerships</li></ul>
+        </div>
+      </div>
     </div>
-  </aside>
+  </section>
 
-  <main class="paper" id="resume">
-    <header class="top">
-      <h1>POOJA TIWARI</h1>
-      <div class="tagline">BUSINESS DEVELOPMENT<span>|</span>ERP &amp; DIGITAL SOLUTIONS<span>|</span>CLIENT RELATIONSHIPS</div>
-      <div class="contact">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mumbai, India</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919699246594">+91-9699-246-594</a><button class="copy" data-copy="+91-9699-246-594" title="Copy phone">copy</button></span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:poojatiwari62@gmail.com">poojatiwari62@gmail.com</a><button class="copy" data-copy="poojatiwari62@gmail.com" title="Copy email">copy</button></span>
+  <section id="skills">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Core skills</span>
+      <h2 class="title">A toolkit built for <span class="gt">growth</span>.</h2>
+      <p class="lead">Tap any skill to light up where it shows up in my experience.</p></div>
+      <div class="skills-grid">
+        <div class="glass skill-card rv">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#5aa9ff" stroke-width="2"><path d="M3 17l6-6 4 4 8-8M14 7h7v7"/></svg></div>
+          <h3>Business &amp; Clients</h3>
+          <div class="chips">
+            <span class="chip" data-q="business development|order-generation|promotion">Business Development Support</span>
+            <span class="chip" data-q="client|user|relationship">Client Relationship Management</span>
+            <span class="chip" data-q="key account|client|channel">Key Account Coordination</span>
+            <span class="chip" data-q="stakeholder">Stakeholder Engagement</span>
+            <span class="chip" data-q="partner">Partnership Development</span>
+          </div>
+        </div>
+        <div class="glass skill-card rv" style="--d:.1s">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#8b7bff" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
+          <h3>Solutions &amp; Process</h3>
+          <div class="chips">
+            <span class="chip" data-q="enterprise|solution">Enterprise Solutions</span>
+            <span class="chip" data-q="Odoo|ERP">ERP / Odoo</span>
+            <span class="chip" data-q="requirement">Business Requirement Gathering</span>
+            <span class="chip" data-q="process|workflow">Process Mapping</span>
+            <span class="chip" data-q="proposal|presentation|report">Proposal &amp; Presentation Preparation</span>
+          </div>
+        </div>
+        <div class="glass skill-card rv" style="--d:.2s">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#3ee0c5" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M16 14.2a5 5 0 0 1 6 4.8"/></svg></div>
+          <h3>Delivery &amp; Teams</h3>
+          <div class="chips">
+            <span class="chip" data-q="coordinat|project">Project Coordination</span>
+            <span class="chip" data-q="internal|teams|stakeholder|cross-functional">Cross-functional Collaboration</span>
+            <span class="chip" data-q="team|coordinat">Team Coordination</span>
+          </div>
+        </div>
       </div>
-    </header>
-
-    <section id="summary">
-      <h2>Professional Summary</h2>
-      <p class="summary searchable">Business development and ERP professional with experience across healthcare services, enterprise software, business process improvement and sports-led social impact. Brings a combination of Odoo ERP knowledge, client and stakeholder coordination, business development support, proposal preparation and cross-functional execution. Experienced in translating business requirements into practical workflows across healthcare, logistics, education and operational environments. Seeking opportunities in business development, key account management, enterprise solutions and strategic partnerships.</p>
-    </section>
-
-    <section id="skills">
-      <h2>Core Skills</h2>
-      <div class="skills" id="skillList">
-        <span class="skill" data-q="business development|order-generation|promotion">Business Development Support</span><span class="bul">•</span>
-        <span class="skill" data-q="client|user|relationship">Client Relationship Management</span><span class="bul">•</span>
-        <span class="skill" data-q="key account|client|channel">Key Account Coordination</span><span class="bul">•</span>
-        <span class="skill" data-q="stakeholder">Stakeholder Engagement</span><span class="bul">•</span>
-        <span class="skill" data-q="partner">Partnership Development</span><span class="bul">•</span>
-        <span class="skill" data-q="proposal|presentation|report">Proposal &amp; Presentation Preparation</span><span class="bul">•</span>
-        <span class="skill" data-q="enterprise|solution">Enterprise Solutions</span><span class="bul">•</span>
-        <span class="skill" data-q="Odoo|ERP">ERP / Odoo</span><span class="bul">•</span>
-        <span class="skill" data-q="requirement">Business Requirement Gathering</span><span class="bul">•</span>
-        <span class="skill" data-q="process|workflow">Process Mapping</span><span class="bul">•</span>
-        <span class="skill" data-q="coordinat|project">Project Coordination</span><span class="bul">•</span>
-        <span class="skill" data-q="internal|teams|cross-functional|stakeholder">Cross-functional Collaboration</span><span class="bul">•</span>
-        <span class="skill" data-q="team|coordinat">Team Coordination</span>
+      <div class="glass tech rv">
+        <h3>Technology</h3>
+        <div class="chips"><span class="chip">Odoo ERP (v9–16)</span><span class="chip">Python</span><span class="chip">PostgreSQL</span><span class="chip">HTML / XML</span><span class="chip">CRM</span><span class="chip">ERP workflow configuration</span><span class="chip">Process mapping</span><span class="chip">Reporting</span></div>
       </div>
-    </section>
+      <div class="hint-bar" id="hintBar"><span id="hint">Tip: tap a skill above, then scroll to Experience.</span><button id="clearHl">Clear highlight</button></div>
+    </div>
+  </section>
 
-    <section id="experience">
-      <h2>Professional Experience <span class="exp-tools"><button data-all="open">Expand all</button>·<button data-all="close">Collapse all</button></span></h2>
+  <section id="journey">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Career journey</span>
+      <h2 class="title">Thirteen years, <span class="gt">one direction</span>.</h2>
+      <p class="lead">From community sports in 2013 to ERP delivery and business development today. Hover or tap a bar for details.</p></div>
+      <div class="glass gantt rv" id="gantt" style="--lw:200px"></div>
+    </div>
+  </section>
 
-      <div class="job current">
-        <div class="job-head"><div><span class="org">QMS MEDICAL ALLIED SERVICES LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
-          <div class="role">Odoo Engineer and Marketing<span class="badge">Current</span></div></div>
-          <div class="dates">Mar 2025 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Work across Odoo ERP, business process support and marketing-related activities within a healthcare services organisation.</li>
-          <li>Support business and operational teams by understanding workflow requirements and coordinating process improvements through ERP.</li>
-          <li>Contribute to corporate healthcare programme coordination, including screening-camp requirements, service discussions and execution support.</li>
-          <li>Support business development initiatives for the CSC channel, including VLE-focused product promotion, partner coordination and order-generation activities.</li>
-          <li>Prepare reports, presentations and internal updates to communicate project progress, operational requirements and outcomes.</li>
-          <li>Coordinate with internal stakeholders to address user issues, support system improvements and maintain continuity of business operations.</li>
-        </ul>
+  <section id="experience">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Professional experience</span>
+      <h2 class="title">The work, <span class="gt">in detail</span>.</h2></div>
+      <div class="filters rv" id="filters">
+        <button class="filter on" data-f="all">All roles</button>
+        <button class="filter" data-f="health">Healthcare</button>
+        <button class="filter" data-f="logistics">Logistics</button>
+        <button class="filter" data-f="energy">Energy &amp; Agri</button>
+        <button class="filter" data-f="edu">Education</button>
+        <button class="filter" data-f="social">Social impact</button>
       </div>
+      <div class="timeline" id="timeline"><div class="t-fill" id="tfill"></div></div>
+    </div>
+  </section>
 
-      <div class="job current">
-        <div class="job-head"><div><span class="org">PLAYLAB INDIA FOUNDATION</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
-          <div class="role">Founder<span class="badge">Current</span></div></div>
-          <div class="dates">May 2025 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Founded an organisation focused on expanding access to sports opportunities, training platforms and grassroots development for young people across India.</li>
-          <li>Defined the foundation's vision, strategic direction and programme priorities, with an emphasis on inclusive participation and youth development.</li>
-          <li>Build relationships with schools, communities and potential partners to support programme outreach and collaboration.</li>
-          <li>Develop sports-led initiatives intended to help young people strengthen skills, confidence and pathways for personal and professional growth.</li>
-        </ul>
+  <section id="impact">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Leadership, community &amp; education</span>
+      <h2 class="title">Beyond the <span class="gt">day job</span>.</h2></div>
+      <div class="duo">
+        <div class="glass feature rv">
+          <span class="live"><span class="dot"></span>Since Jan 2013</span>
+          <div class="big gt"><span data-count="13">0</span>+ yrs</div>
+          <h3>Anstrengung United · Mumbai</h3>
+          <div style="color:var(--muted)">Social Worker / Sports Development Volunteer</div>
+          <p>Contribute to grassroots sports development and youth empowerment through mentorship and community outreach.</p>
+          <p>Support initiatives that promote equal opportunity, sports participation, talent development and personal growth among young people.</p>
+        </div>
+        <div class="stack">
+          <div class="glass mini rv" style="--d:.05s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+            <div><h4>Master of Computer Applications (MCA)</h4><p>Thakur Institute of Management Studies, Career Development &amp; Research, University of Mumbai</p><div class="yr">2018</div></div></div>
+          <div class="glass mini rv" style="--d:.1s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></div>
+            <div><h4>Bachelor of Science: Mathematics</h4><p>Guru Nanak Khalsa College, University of Mumbai</p><div class="yr">2013</div></div></div>
+          <div class="glass mini rv" style="--d:.15s"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></div>
+            <div><h4>Earlier experience</h4><p>Technogeo Soft Solution Pvt. Ltd. · Odoo Trainee · Oct 2018 – Jan 2019<br>Playerzpot Media Pvt. Ltd. · PHP Trainee · Jan 2018 – Apr 2018</p></div></div>
+        </div>
       </div>
+    </div>
+  </section>
 
-      <div class="job">
-        <div class="job-head"><div><span class="org">GRAVITY ENGINEERING SERVICES PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">India</span>
-          <div class="role">Lead Odoo Engineer</div></div>
-          <div class="dates">Mar 2024 – Mar 2025<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Led Odoo 16 Enterprise customisation and solution development for OLLKOM Logistics.</li>
-          <li>Gathered business requirements and developed ERP functionality across HR, inventory, credit limits, purchase requisitions, depot operations, payment requests and deduction requests.</li>
-          <li>Contributed to migration from Odoo 14 to Odoo 16, including data migration and validation activities.</li>
-          <li>Worked with users and project stakeholders to resolve issues, test enhancements and support system usage.</li>
-        </ul>
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="rv"><span class="eyebrow">Get in touch</span>
+      <h2 class="title">Let's build <span class="gt">what's next</span>.</h2>
+      <p class="lead">Open to roles in business development, key account management, enterprise solutions and strategic partnerships.</p>
+      <div class="cta">
+        <a class="btn btn-grad magnetic" href="mailto:poojatiwari62@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>Email me</a>
+        <a class="btn magnetic" href="Pooja_Tiwari_Resume.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>Download PDF</a>
+        <button class="btn magnetic" onclick="window.print()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print</button>
+      </div></div>
+      <div class="c-cards">
+        <div class="glass c-card rv" data-copy="poojatiwari62@gmail.com"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></div><div><small>Email · tap to copy</small><b>poojatiwari62@gmail.com</b></div></div>
+        <div class="glass c-card rv" style="--d:.08s" data-copy="+91-9699-246-594"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div><div><small>Phone · tap to copy</small><b>+91-9699-246-594</b></div></div>
+        <div class="glass c-card rv" style="--d:.16s" data-copy="Mumbai, India"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><small>Based in</small><b>Mumbai, India</b></div></div>
       </div>
+    </div>
+  </section>
+</main>
 
-      <div class="job">
-        <div class="job-head"><div><span class="org">MOUNT MERU INDIA PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
-          <div class="role">Group-level Odoo Manager</div></div>
-          <div class="dates">Aug 2023 – Mar 2024<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Worked on Odoo customisation and development for the India Shared Services Group using Odoo 15 Enterprise.</li>
-          <li>Coordinated business requirements and vendor interactions for petroleum and LPG initiatives, including lubricants and cylinder-management workflows.</li>
-          <li>Supported requirement planning for an agriculture business vertical and alignment of operational needs with ERP processes.</li>
-          <li>Contributed to configuration and development across inventory, credit limits, purchase requisitions and depot operations.</li>
-        </ul>
-      </div>
-
-      <div class="job">
-        <div class="job-head"><div><span class="org">DEXRA SOLUTION PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">Chennai, India</span>
-          <div class="role">Senior Odoo Developer</div></div>
-          <div class="dates">Aug 2022 – Aug 2023<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Developed and integrated Odoo functionalities for education-sector clients, including HRMS, student management, fee management, university management, calendar and timetable workflows.</li>
-          <li>Customised solutions for school and college clients across multiple Odoo versions, aligning system functionality with client requirements.</li>
-          <li>Participated in project discussions and supported onboarding-related activities.</li>
-        </ul>
-      </div>
-
-      <div class="job">
-        <div class="job-head"><div><span class="org">QMS MEDICAL ALLIED SERVICES LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
-          <div class="role">Odoo Developer</div></div>
-          <div class="dates">Feb 2019 – Jul 2022<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Worked on the healthcare-camp application used by medical representatives and field officers to support screening operations.</li>
-          <li>Supported development and enhancement of the organisation's Odoo ERP system.</li>
-          <li>Mapped business processes into ERP workflows and supported process design across sales, purchase, inventory, manufacturing, HRMS, calendar and CRM.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="leadership">
-      <h2>Leadership &amp; Community Experience</h2>
-      <div class="job current">
-        <div class="job-head"><div><span class="org">ANSTRENGUNG UNITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
-          <div class="role">Social Worker / Sports Development Volunteer</div></div>
-          <div class="dates">Jan 2013 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
-        <ul>
-          <li>Contribute to grassroots sports development and youth empowerment through mentorship and community outreach.</li>
-          <li>Support initiatives that promote equal opportunity, sports participation, talent development and personal growth among young people.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="earlier">
-      <h2>Earlier Experience</h2>
-      <ul class="simple searchable">
-        <li><b>Technogeo Soft Solution Pvt. Ltd.</b><span class="sep">|</span>Odoo Trainee<span class="sep">|</span><span class="muted">Oct 2018 – Jan 2019</span></li>
-        <li><b>Playerzpot Media Pvt. Ltd.</b><span class="sep">|</span>PHP Trainee<span class="sep">|</span><span class="muted">Jan 2018 – Apr 2018</span></li>
-      </ul>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <ul class="simple searchable">
-        <li><b>Master of Computer Applications (MCA)</b><span class="sep">|</span>Thakur Institute of Management Studies, Career Development &amp; Research, University of Mumbai<span class="sep">|</span><span class="muted">2018</span></li>
-        <li><b>Bachelor of Science – Mathematics</b><span class="sep">|</span>Guru Nanak Khalsa College, University of Mumbai<span class="sep">|</span><span class="muted">2013</span></li>
-      </ul>
-    </section>
-
-    <section id="technology">
-      <h2>Technology</h2>
-      <p class="searchable">Odoo ERP (versions 9–16 reflected in project history)<span class="sep">•</span>Python<span class="sep">•</span>PostgreSQL<span class="sep">•</span>HTML / XML<span class="sep">•</span>CRM<span class="sep">•</span>ERP workflow configuration and process mapping<span class="sep">•</span>Reporting</p>
-    </section>
-
-    <footer class="pfoot">POOJA TIWARI | BUSINESS DEVELOPMENT &amp; ERP SOLUTIONS</footer>
-  </main>
-</div>
-
+<footer class="site"><div class="container"><span>© 2026 Pooja Tiwari</span><span>Business Development · ERP &amp; Digital Solutions · Client Relationships</span></div></footer>
+<button class="to-top" id="toTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div class="tip" id="tip"></div>
 <div class="toast" id="toast"></div>
 
+<!-- ===== Print / PDF document ===== -->
+<article class="pdoc" id="pdoc">
+  <header class="ph">
+    <div class="pm"><span>PT</span></div>
+    <div class="pi">
+      <h1>Pooja Tiwari</h1>
+      <div class="tg">Business Development<b>/</b>ERP &amp; Digital Solutions<b>/</b>Client Relationships</div>
+      <div class="ct">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mumbai, India</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>+91-9699-246-594</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>poojatiwari62@gmail.com</span>
+      </div>
+    </div>
+  </header>
+  <div class="pbody">
+    <div class="pmain">
+      <div class="psec"><h2>Professional Summary</h2>
+        <p class="psum">Business development and ERP professional with experience across healthcare services, enterprise software, business process improvement and sports-led social impact. Brings a combination of Odoo ERP knowledge, client and stakeholder coordination, business development support, proposal preparation and cross-functional execution. Experienced in translating business requirements into practical workflows across healthcare, logistics, education and operational environments.</p></div>
+      <div class="psec"><h2>Professional Experience</h2><div id="pjobs"></div></div>
+      <div class="psec"><h2>Leadership &amp; Community</h2>
+        <div class="pjob cur" style="--pc:#0f7d72"><div class="pjh"><span class="prole">Social Worker / Sports Development Volunteer</span><span class="pdate">Jan 2013 – Present</span></div>
+        <div class="porg">Anstrengung United <em>· Mumbai, India</em></div>
+        <ul><li>Contribute to grassroots sports development and youth empowerment through mentorship and community outreach.</li>
+        <li>Support initiatives that promote equal opportunity, sports participation, talent development and personal growth among young people.</li></ul></div></div>
+      <div class="psec"><h2>Earlier Experience</h2>
+        <div class="pearly"><div><b>Odoo Trainee</b><span>Technogeo Soft Solution Pvt. Ltd.</span><i>Oct 2018 – Jan 2019</i></div>
+        <div><b>PHP Trainee</b><span>Playerzpot Media Pvt. Ltd.</span><i>Jan 2018 – Apr 2018</i></div></div></div>
+    </div>
+    <aside class="pside">
+      <div class="card"><h2>At a glance</h2>
+        <div class="stats-p"><div><b>8+</b><span>years with Odoo ERP</span></div><div><b>6</b><span>organisations</span></div><div><b>v9–16</b><span>Odoo versions</span></div><div><b>13+</b><span>years community work</span></div></div></div>
+      <div class="card"><h2>Core Skills</h2>
+        <div class="grp">Business &amp; Clients</div>
+        <div class="pills"><span>Business Development Support</span><span>Client Relationship Management</span><span>Key Account Coordination</span><span>Stakeholder Engagement</span><span>Partnership Development</span></div>
+        <div class="grp">Solutions &amp; Process</div>
+        <div class="pills"><span>Enterprise Solutions</span><span>ERP / Odoo</span><span>Business Requirement Gathering</span><span>Process Mapping</span><span>Proposal &amp; Presentation Preparation</span></div>
+        <div class="grp">Delivery &amp; Teams</div>
+        <div class="pills"><span>Project Coordination</span><span>Cross-functional Collaboration</span><span>Team Coordination</span></div></div>
+      <div class="card"><h2>Technology</h2>
+        <div class="pills dark"><span>Odoo ERP (v9–16)</span><span>Python</span><span>PostgreSQL</span><span>HTML / XML</span><span>CRM</span><span>ERP workflow configuration</span><span>Process mapping</span><span>Reporting</span></div></div>
+      <div class="card"><h2>Seeking</h2>
+        <ul class="pseek"><li>Business Development</li><li>Key Account Management</li><li>Enterprise Solutions</li><li>Strategic Partnerships</li></ul></div>
+      <div class="card"><h2>Education</h2>
+        <div class="pedu"><b>Master of Computer Applications (MCA)</b><span>Thakur Institute of Management Studies, Career Development &amp; Research, University of Mumbai</span><i>2018</i></div>
+        <div class="pedu"><b>B.Sc. Mathematics</b><span>Guru Nanak Khalsa College, University of Mumbai</span><i>2013</i></div></div>
+    </aside>
+  </div>
+</article>
+
 <script>
-(function(){
-  const $ = (s, r=document) => r.querySelector(s), $$ = (s, r=document) => [...r.querySelectorAll(s)];
+(() => {
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(pointer: fine)').matches;
 
-  // Collapsible roles
-  $$('.job-head').forEach(h => h.addEventListener('click', () => h.parentElement.classList.toggle('collapsed')));
-  $$('[data-all]').forEach(b => b.addEventListener('click', () =>
-    $$('.job').forEach(j => j.classList.toggle('collapsed', b.dataset.all === 'close'))));
+/* ---------- Data ---------- */
+const DOM = {
+  health:   {label:'Healthcare',    c:'#5aa9ff', p:'#1d5a8c'},
+  social:   {label:'Social impact', c:'#3ee0c5', p:'#0f7d72'},
+  logistics:{label:'Logistics',     c:'#ffb86b', p:'#b5651d'},
+  energy:   {label:'Energy & Agri', c:'#ff7a9a', p:'#b23a5a'},
+  edu:      {label:'Education',     c:'#8b7bff', p:'#5b4bd1'},
+  train:    {label:'Training',      c:'#9fb0c4', p:'#5c6c7d'}
+};
+const JOBS = [
+  {org:'QMS Medical Allied Services Limited', loc:'Mumbai, India', role:'Odoo Engineer and Marketing', from:[2025,3], to:null, dates:'Mar 2025 – Present', d:'health',
+   tags:['Odoo ERP','Business Development','CSC Channel','Healthcare'],
+   b:['Work across Odoo ERP, business process support and marketing-related activities within a healthcare services organisation.',
+      'Support business and operational teams by understanding workflow requirements and coordinating process improvements through ERP.',
+      'Contribute to corporate healthcare programme coordination, including screening-camp requirements, service discussions and execution support.',
+      'Support business development initiatives for the CSC channel, including VLE-focused product promotion, partner coordination and order-generation activities.',
+      'Prepare reports, presentations and internal updates to communicate project progress, operational requirements and outcomes.',
+      'Coordinate with internal stakeholders to address user issues, support system improvements and maintain continuity of business operations.']},
+  {org:'Playlab India Foundation', loc:'Mumbai, India', role:'Founder', from:[2025,5], to:null, dates:'May 2025 – Present', d:'social',
+   tags:['Founder','Strategy','Partnerships','Youth Sports'],
+   b:['Founded an organisation focused on expanding access to sports opportunities, training platforms and grassroots development for young people across India.',
+      "Defined the foundation's vision, strategic direction and programme priorities, with an emphasis on inclusive participation and youth development.",
+      'Build relationships with schools, communities and potential partners to support programme outreach and collaboration.',
+      'Develop sports-led initiatives intended to help young people strengthen skills, confidence and pathways for personal and professional growth.']},
+  {org:'Gravity Engineering Services Private Limited', loc:'India', role:'Lead Odoo Engineer', from:[2024,3], to:[2025,3], dates:'Mar 2024 – Mar 2025', d:'logistics',
+   tags:['Odoo 16 Enterprise','Odoo 14 → 16 Migration','OLLKOM Logistics'],
+   b:['Led Odoo 16 Enterprise customisation and solution development for OLLKOM Logistics.',
+      'Gathered business requirements and developed ERP functionality across HR, inventory, credit limits, purchase requisitions, depot operations, payment requests and deduction requests.',
+      'Contributed to migration from Odoo 14 to Odoo 16, including data migration and validation activities.',
+      'Worked with users and project stakeholders to resolve issues, test enhancements and support system usage.']},
+  {org:'Mount Meru India Private Limited', loc:'Mumbai, India', role:'Group-level Odoo Manager', from:[2023,8], to:[2024,3], dates:'Aug 2023 – Mar 2024', d:'energy',
+   tags:['Odoo 15 Enterprise','Petroleum & LPG','Vendor Coordination'],
+   b:['Worked on Odoo customisation and development for the India Shared Services Group using Odoo 15 Enterprise.',
+      'Coordinated business requirements and vendor interactions for petroleum and LPG initiatives, including lubricants and cylinder-management workflows.',
+      'Supported requirement planning for an agriculture business vertical and alignment of operational needs with ERP processes.',
+      'Contributed to configuration and development across inventory, credit limits, purchase requisitions and depot operations.']},
+  {org:'Dexra Solution Private Limited', loc:'Chennai, India', role:'Senior Odoo Developer', from:[2022,8], to:[2023,8], dates:'Aug 2022 – Aug 2023', d:'edu',
+   tags:['Education ERP','HRMS','Multi-version Odoo'],
+   b:['Developed and integrated Odoo functionalities for education-sector clients, including HRMS, student management, fee management, university management, calendar and timetable workflows.',
+      'Customised solutions for school and college clients across multiple Odoo versions, aligning system functionality with client requirements.',
+      'Participated in project discussions and supported onboarding-related activities.']},
+  {org:'QMS Medical Allied Services Limited', loc:'Mumbai, India', role:'Odoo Developer', from:[2019,2], to:[2022,7], dates:'Feb 2019 – Jul 2022', d:'health',
+   tags:['Healthcare-camp App','Process Mapping','CRM'],
+   b:['Worked on the healthcare-camp application used by medical representatives and field officers to support screening operations.',
+      "Supported development and enhancement of the organisation's Odoo ERP system.",
+      'Mapped business processes into ERP workflows and supported process design across sales, purchase, inventory, manufacturing, HRMS, calendar and CRM.']}
+];
+const short = s => s.replace(/ (Private|Pvt\.?) Limited| Limited/, '').replace('Medical Allied Services', 'Medical');
+const GANTT = [
+  {l:'Anstrengung United', r:'Social Worker / Sports Volunteer', from:[2013,1], to:null, d:'social'},
+  {l:'Playerzpot Media', r:'PHP Trainee', from:[2018,1], to:[2018,4], d:'train'},
+  {l:'Technogeo Soft Solution', r:'Odoo Trainee', from:[2018,10], to:[2019,1], d:'train'},
+  ...JOBS.slice().reverse().map(j => ({l:short(j.org), r:j.role, from:j.from, to:j.to, d:j.d}))
+];
+const NOW = [2026, 12];
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const months = (a, b) => (b[0] - a[0]) * 12 + (b[1] - a[1]) + 1;
+const dur = (a, b) => { const m = months(a, b || NOW), y = Math.floor(m / 12), r = m % 12; return [y && y + ' yr' + (y > 1 ? 's' : ''), r && r + ' mo' + (r > 1 ? 's' : '')].filter(Boolean).join(' '); };
 
-  // Copy contact details
-  const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1600); };
-  $$('.copy').forEach(b => b.addEventListener('click', e => {
-    e.preventDefault();
-    navigator.clipboard.writeText(b.dataset.copy).then(() => toast('Copied ' + b.dataset.copy));
-  }));
+/* ---------- PDF document ---------- */
+$('#pjobs').innerHTML = JOBS.map(j => `<div class="pjob ${j.to ? '' : 'cur'}" style="--pc:${DOM[j.d].p}">
+  <div class="pjh"><span class="prole">${esc(j.role)}</span><span class="pdate">${j.dates}</span></div>
+  <div class="porg">${esc(j.org)} <em>· ${j.loc}</em></div>
+  <ul>${j.b.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 
-  // Search / highlight
-  const targets = () => [...$$('.job li'), ...$$('.searchable')];
-  const originals = new Map();
-  targets().forEach(el => originals.set(el, el.innerHTML));
-  const esc = s => s.replace(/[.*+?^${}()[\]\\]/g, '\\$&');
+/* ---------- Timeline cards ---------- */
+const tl = $('#timeline');
+JOBS.forEach((j, i) => {
+  const el = document.createElement('div');
+  el.className = 't-item rv'; el.dataset.d = j.d; el.style.setProperty('--c', DOM[j.d].c);
+  el.innerHTML = `<article class="glass job">
+    <div class="job-top"><span class="when">${j.dates}<span class="dur">· ${dur(j.from, j.to)}</span></span>${j.to ? '' : '<span class="live"><span class="dot"></span>Current</span>'}</div>
+    <h3>${esc(j.role)}</h3><div class="org">${esc(j.org)} · ${j.loc}</div>
+    <div class="tags">${j.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>
+    <ul>${j.b.map((x, k) => `<li class="${k > 2 ? 'more' : ''}">${esc(x)}</li>`).join('')}</ul>
+    ${j.b.length > 3 ? `<button class="toggle"><span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>` : ''}
+  </article>`;
+  tl.appendChild(el);
+});
+const items = $$('.t-item');
+const layout = () => items.filter(t => !t.classList.contains('gone')).forEach((t, k) => { t.classList.toggle('right', k % 2 === 1); t.classList.toggle('shift', k > 0); });
+const label = job => { const b = $('.toggle span', job); if (b) b.textContent = job.classList.contains('expanded') ? 'Show less' : `Show ${$$('li.more', job).length} more`; };
+$$('.job').forEach(label);
+layout();
+$$('.toggle', tl).forEach(b => b.addEventListener('click', () => { const job = b.closest('.job'); job.classList.toggle('expanded'); label(job); updateFill(); }));
 
-  function highlight(query){
-    const terms = query.split(/[|,]/).map(t => t.trim()).filter(Boolean);
-    let count = 0;
-    originals.forEach((html, el) => { el.innerHTML = html; el.classList.remove('dim'); });
-    $$('.job').forEach(j => j.classList.remove('dim'));
-    if (!terms.length){ $('#hint').textContent = 'Tip: click any core skill to highlight related experience.'; return; }
-    const re = new RegExp('(' + terms.map(esc).join('|') + ')', 'gi');
-    originals.forEach((html, el) => {
-      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
-      const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
-      let hit = false;
-      nodes.forEach(n => {
-        if (!re.test(n.nodeValue)) return; re.lastIndex = 0; hit = true;
-        const span = document.createElement('span');
-        span.innerHTML = n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re, m => { count++; return '<mark>' + m + '</mark>'; });
-        n.replaceWith(...span.childNodes);
-      });
-      if (el.matches('.job li')) el.classList.toggle('dim', !hit);
-    });
-    $$('.job').forEach(j => { const any = $$('li', j).some(li => !li.classList.contains('dim')); j.classList.toggle('dim', !any); if (any) j.classList.remove('collapsed'); });
-    $('#hint').textContent = count ? count + ' match' + (count > 1 ? 'es' : '') + ' highlighted.' : 'No matches.';
-    const first = $('mark'); if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
-  }
-
-  const q = $('#q');
-  let timer;
-  q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { clearActive(); highlight(q.value); }, 200); });
-  const clearActive = () => $$('.skill.on, .chip-s.on').forEach(x => x.classList.remove('on'));
-  $$('.skill, .chip-s').forEach(c => c.addEventListener('click', () => {
-    const was = c.classList.contains('on');
-    clearActive();
-    if (was){ q.value = ''; highlight(''); return; }
-    c.classList.add('on'); q.value = c.dataset.q.replace(/\|/g, ', '); highlight(c.dataset.q);
-  }));
-  q.addEventListener('keydown', e => { if (e.key === 'Escape'){ q.value=''; clearActive(); highlight(''); } });
-
-  // Clear highlights before printing so the PDF stays clean
-  window.addEventListener('beforeprint', () => { $$('.reveal').forEach(r => r.classList.add('in')); q.value=''; clearActive(); highlight(''); });
-
-  // Reveal on scroll
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
-  $$('main section, .job').forEach((el, i) => { el.classList.add('reveal'); io.observe(el); });
-
-  // Scroll progress
-  const bar = $('#progress');
-  const onScroll = () => { const h = document.documentElement; bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%'; };
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-
-  // Count-up numbers in the sidebar
-  $$('[data-count]').forEach(el => {
-    const end = +el.dataset.count, start = +(el.dataset.from || 0), t0 = performance.now(), dur = 1200;
-    const step = t => { const p = Math.min(1, (t - t0) / dur), v = Math.round(start + (end - start) * (1 - Math.pow(1 - p, 3))); el.textContent = v; if (p < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
+$$('.filter').forEach(f => f.addEventListener('click', () => {
+  $$('.filter').forEach(x => x.classList.toggle('on', x === f));
+  items.forEach(t => {
+    const show = f.dataset.f === 'all' || t.dataset.d === f.dataset.f;
+    t.classList.toggle('gone', !show);
+    if (show && !reduce){ t.classList.remove('in'); requestAnimationFrame(() => requestAnimationFrame(() => t.classList.add('in'))); }
   });
+  layout(); updateFill();
+}));
 
-  // Active nav link
-  const links = $$('#nav a');
-  const obs = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
-  }), {rootMargin:'-40% 0px -55% 0px'});
-  $$('main section').forEach(s => obs.observe(s));
+/* ---------- Gantt ---------- */
+const g = $('#gantt'), Y0 = 2013, Y1 = 2027, span = (Y1 - Y0) * 12;
+const pos = d => ((d[0] - Y0) * 12 + d[1] - 1) / span * 100;
+let gh = '<div class="g-axis">' + Array.from({length: Y1 - Y0 + 1}, (_, k) => `<span>'${String(Y0 + k).slice(2)}</span>`).join('') + '</div>';
+GANTT.forEach((r, i) => {
+  const L = pos(r.from), R = pos(r.to ? [r.to[0], r.to[1] + 1] : [NOW[0], NOW[1] + 1]), c = DOM[r.d].c;
+  gh += `<div class="g-row"><div class="g-lbl" title="${esc(r.l)}">${esc(r.l)}</div><div class="g-lane"><div class="g-bar ${r.to ? '' : 'now'}" data-i="${i}" style="left:${L}%;width:${Math.max(R - L, 1.4)}%;background:linear-gradient(90deg,${c},${c}99);color:${c};transition-delay:${i * 90}ms"></div></div></div>`;
+});
+gh += '<div class="legend">' + Object.values(DOM).map(d => `<span><i style="background:${d.c}"></i>${d.label}</span>`).join('') + '</div>';
+g.innerHTML = gh;
+const tip = $('#tip');
+const fmt = d => d ? new Date(d[0], d[1] - 1).toLocaleString('en', {month:'short', year:'numeric'}) : 'Present';
+$$('.g-bar', g).forEach(b => {
+  const r = GANTT[b.dataset.i];
+  const move = e => { tip.style.left = Math.max(8, Math.min(e.clientX + 14, innerWidth - 270)) + 'px'; tip.style.top = (e.clientY + 16) + 'px'; };
+  const show = e => { tip.innerHTML = `<b>${esc(r.r)}</b>${esc(r.l)}<br><span>${fmt(r.from)} – ${fmt(r.to)} · ${dur(r.from, r.to)}</span>`; tip.style.opacity = 1; move(e); };
+  b.addEventListener('mouseenter', show); b.addEventListener('mousemove', move);
+  b.addEventListener('mouseleave', () => tip.style.opacity = 0);
+  b.addEventListener('click', e => { show(e); clearTimeout(tip._h); tip._h = setTimeout(() => tip.style.opacity = 0, 2400); });
+});
+
+/* ---------- Marquee ---------- */
+const words = ['Business Development','Odoo ERP','Client Relationships','Key Accounts','Process Mapping','Strategic Partnerships','Enterprise Solutions','Stakeholder Engagement','Proposals & Presentations','Healthcare','Logistics','Education'];
+$('#track').innerHTML = [...words, ...words].map(w => `<span>${esc(w)}</span>`).join('');
+
+/* ---------- Hero ---------- */
+$$('[data-split]').forEach((el, li) => { el.innerHTML = [...el.textContent].map((c, k) => `<span class="ch" style="--i:${k + li * 6}">${c}</span>`).join(''); });
+const phrases = ['ERP & Digital Solutions', 'Client Relationships', 'Strategic Partnerships', 'Odoo Solutions', 'Key Account Management'];
+const typeEl = $('#type');
+let pi = 0, ci = 0, del = false;
+(function type(){
+  if (reduce){ typeEl.textContent = phrases[0]; return; }
+  const p = phrases[pi];
+  ci += del ? -1 : 1; typeEl.textContent = p.slice(0, ci);
+  let t = del ? 35 : 70;
+  if (!del && ci === p.length){ t = 1800; del = true; }
+  else if (del && ci === 0){ del = false; pi = (pi + 1) % phrases.length; t = 300; }
+  setTimeout(type, t);
+})();
+
+const start = () => { $('#loader').classList.add('done'); document.body.classList.add('loaded'); };
+if (document.readyState === 'complete') setTimeout(start, 350); else addEventListener('load', () => setTimeout(start, 350));
+setTimeout(start, 2500);
+
+/* ---------- Reveal + counters ---------- */
+const countUp = el => {
+  if (el.dataset.done) return; el.dataset.done = 1;
+  const end = +el.dataset.count, t0 = performance.now(), D = reduce ? 1 : 1400;
+  const step = t => { const p = Math.min(1, (t - t0) / D); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 4))); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+};
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in'); $$('[data-count]', e.target).forEach(countUp); io.unobserve(e.target);
+}), {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+$$('.rv').forEach(el => io.observe(el));
+
+/* ---------- Skill highlight ---------- */
+const lis = $$('.job li'); lis.forEach(li => li.dataset.t = li.textContent);
+const hintBar = $('#hintBar'), hint = $('#hint');
+function highlight(q){
+  const terms = (q || '').split('|').filter(Boolean);
+  lis.forEach(li => { li.innerHTML = esc(li.dataset.t); li.classList.remove('dimmed'); });
+  $$('.job').forEach(j => { j.classList.remove('expanded'); label(j); });
+  if (!terms.length){ hintBar.classList.remove('active'); hint.textContent = 'Tip: tap a skill above, then scroll to Experience.'; updateFill(); return; }
+  const re = new RegExp('(' + terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')', 'gi');
+  let n = 0;
+  lis.forEach(li => {
+    const t = li.dataset.t, hit = t.search(re) >= 0;
+    if (hit){ li.innerHTML = esc(t).replace(re, m => (n++, `<mark>${m}</mark>`)); if (li.classList.contains('more')) li.closest('.job').classList.add('expanded'); }
+    else li.classList.add('dimmed');
+  });
+  $$('.job').forEach(label);
+  if (!$('.filter.on').matches('[data-f="all"]')) $('.filter[data-f="all"]').click();
+  hintBar.classList.add('active');
+  hint.innerHTML = n ? `<b style="color:var(--gold)">${n} match${n > 1 ? 'es' : ''}</b> highlighted in <a href="#experience" style="color:var(--a1);text-decoration:underline">Experience ↓</a>` : 'No direct matches in experience bullets.';
+  updateFill();
+}
+$$('.chip[data-q]').forEach(c => c.addEventListener('click', () => {
+  const on = c.classList.contains('on');
+  $$('.chip.on').forEach(x => x.classList.remove('on'));
+  if (on) return highlight('');
+  c.classList.add('on'); highlight(c.dataset.q);
+}));
+$('#clearHl').addEventListener('click', () => { $$('.chip.on').forEach(x => x.classList.remove('on')); highlight(''); });
+
+/* ---------- Scroll UI ---------- */
+const fill = $('#tfill'), prog = $('#progress'), nav = $('#nav'), toTop = $('#toTop');
+function updateFill(){ const r = tl.getBoundingClientRect(); fill.style.height = Math.max(0, Math.min(r.height, innerHeight * .6 - r.top)) + 'px'; }
+let lastY = 0;
+function onScroll(){
+  const h = document.documentElement, y = h.scrollTop;
+  prog.style.width = (y / Math.max(1, h.scrollHeight - h.clientHeight) * 100) + '%';
+  nav.classList.toggle('hide', y > lastY && y > 400 && !document.body.classList.contains('open'));
+  toTop.classList.toggle('show', y > 900);
+  lastY = y; updateFill();
+}
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+toTop.addEventListener('click', () => scrollTo({top: 0, behavior: 'smooth'}));
+const links = $$('#links a');
+const sio = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.hash === '#' + e.target.id));
+}), {rootMargin: '-45% 0px -50% 0px'});
+$$('main section[id]').forEach(s => sio.observe(s));
+
+const drawer = $('#drawer');
+const setMenu = o => { drawer.classList.toggle('open', o); document.body.classList.toggle('open', o); nav.classList.remove('hide'); };
+$('#menuBtn').addEventListener('click', () => setMenu(!drawer.classList.contains('open')));
+$$('a', drawer).forEach((a, i) => { a.style.transitionDelay = (i * 40) + 'ms'; a.addEventListener('click', () => setMenu(false)); });
+
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1800); };
+$$('[data-copy]').forEach(el => el.addEventListener('click', () => {
+  const v = el.dataset.copy;
+  (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(() => toast('Copied: ' + v), () => toast(v));
+}));
+
+/* ---------- Pointer effects ---------- */
+const glow = $('#glow');
+if (fine && !reduce){
+  addEventListener('pointermove', e => {
+    glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px';
+    const c = e.target.closest && e.target.closest('.glass'); if (!c) return;
+    const r = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+  }, {passive: true});
+  const orbit = $('#orbit'), card = $('#card3d');
+  orbit.addEventListener('pointermove', e => {
+    const r = orbit.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    card.style.transform = `rotateY(${x * 22}deg) rotateX(${-y * 22}deg)`;
+  });
+  orbit.addEventListener('pointerleave', () => card.style.transform = '');
+  $$('.magnetic').forEach(b => {
+    b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .18}px,${(e.clientY - r.top - r.height / 2) * .3}px)`; });
+    b.addEventListener('pointerleave', () => b.style.transform = '');
+  });
+} else glow.style.display = 'none';
+
+/* ---------- Particle network ---------- */
+const cv = $('#net'), cx = cv.getContext('2d');
+let W, H, dpr = 1, P = [], mouse = {x: -9999, y: -9999}, running = !reduce;
+function size(){
+  dpr = Math.min(devicePixelRatio || 1, 2);
+  W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
+  cv.style.width = innerWidth + 'px'; cv.style.height = innerHeight + 'px';
+  const n = innerWidth < 720 ? 28 : 64;
+  P = Array.from({length: n}, () => ({x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35 * dpr, vy: (Math.random() - .5) * .35 * dpr}));
+}
+size(); addEventListener('resize', size);
+addEventListener('pointermove', e => { mouse.x = e.clientX * dpr; mouse.y = e.clientY * dpr; }, {passive: true});
+document.addEventListener('visibilitychange', () => { const was = running; running = !document.hidden && !reduce; if (running && !was) requestAnimationFrame(draw); });
+function draw(){
+  if (!running) return;
+  cx.clearRect(0, 0, W, H);
+  const D = 150 * dpr;
+  for (const p of P){
+    p.x += p.vx; p.y += p.vy;
+    if (p.x < 0 || p.x > W) p.vx *= -1;
+    if (p.y < 0 || p.y > H) p.vy *= -1;
+    const dx = mouse.x - p.x, dy = mouse.y - p.y;
+    if (Math.hypot(dx, dy) < D * 1.3){ p.x += dx * .004; p.y += dy * .004; }
+  }
+  cx.lineWidth = dpr * .8;
+  for (let i = 0; i < P.length; i++){
+    const a = P[i];
+    for (let j = i + 1; j < P.length; j++){
+      const b = P[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < D){ cx.strokeStyle = `rgba(120,170,255,${(1 - d / D) * .22})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); }
+    }
+    cx.fillStyle = 'rgba(160,200,255,.6)'; cx.beginPath(); cx.arc(a.x, a.y, 1.6 * dpr, 0, 7); cx.fill();
+  }
+  requestAnimationFrame(draw);
+}
+if (running) requestAnimationFrame(draw);
 })();
 </script>
 </body>
