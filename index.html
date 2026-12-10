@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pooja Tiwari — Business Development | ERP &amp; Digital Solutions</title>
+<meta name="description" content="Resume of Pooja Tiwari — Business Development, ERP (Odoo) &amp; Digital Solutions, Client Relationships. Mumbai, India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1b4c7d; --navy-dark:#133a61; --ink:#2d343c; --muted:#4b555f;
+    --line:#d6dee7; --bg:#eef2f6; --paper:#ffffff; --tint:#f3f7fb; --hl:#fff1b8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:Aptos,Inter,"Segoe UI",Calibri,"Helvetica Neue",Arial,sans-serif;
+    font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--navy);text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* ---------- Toolbar (screen only) ---------- */
+  .toolbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+  .toolbar-inner{max-width:1100px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:16px}
+  .brand{font-weight:800;letter-spacing:.06em;color:var(--navy);white-space:nowrap}
+  .nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:13px;color:var(--muted);padding:6px 10px;border-radius:6px;white-space:nowrap}
+  .nav a:hover,.nav a.active{background:var(--tint);color:var(--navy);text-decoration:none}
+  .actions{display:flex;gap:8px}
+  .btn{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 inherit;font-family:inherit;
+    border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--navy);transition:.15s}
+  .btn svg{width:15px;height:15px}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-dark);text-decoration:none}
+  .btn-ghost{background:#fff;color:var(--navy)}
+  .btn-ghost:hover{background:var(--tint);text-decoration:none}
+
+  /* ---------- Layout ---------- */
+  .wrap{max-width:1100px;margin:28px auto 60px;padding:0 20px;display:grid;
+    grid-template-columns:260px 1fr;gap:24px;align-items:start}
+  .side{position:sticky;top:76px;display:flex;flex-direction:column;gap:16px}
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .card h4{margin:0 0 10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .stat{display:flex;justify-content:space-between;align-items:baseline;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13px}
+  .stat:last-child{border-bottom:0}
+  .stat b{color:var(--navy);font-size:15px;text-align:right;margin-left:10px}
+  .search{width:100%;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px}
+  .search:focus{outline:2px solid rgba(27,76,125,.25);border-color:var(--navy)}
+  .hint{font-size:12px;color:var(--muted);margin-top:8px}
+  .chips-s{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .chip-s{font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 10px;cursor:pointer;color:var(--ink)}
+  .chip-s:hover,.chip-s.on{border-color:var(--navy);color:var(--navy);background:var(--tint)}
+
+  /* ---------- Paper (the resume) ---------- */
+  .paper{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    box-shadow:0 10px 30px rgba(20,40,70,.07);padding:48px 56px}
+  header.top{text-align:center;padding-bottom:14px;border-bottom:3px solid var(--navy);margin-bottom:6px}
+  header.top h1{margin:0;font-size:34px;letter-spacing:.14em;color:var(--navy);font-weight:800}
+  .tagline{margin:8px 0 10px;font-weight:700;font-size:13.5px;letter-spacing:.06em;color:var(--ink)}
+  .tagline span{color:var(--navy);margin:0 6px}
+  .contact{font-size:13.5px;color:var(--muted);display:flex;justify-content:center;flex-wrap:wrap;gap:4px 14px}
+  .contact a,.contact span{display:inline-flex;align-items:center;gap:6px;color:var(--muted)}
+  .contact svg{width:14px;height:14px;color:var(--navy)}
+  .copy{border:0;background:none;color:var(--navy);cursor:pointer;font-size:11px;padding:0 2px;opacity:.7}
+  .copy:hover{opacity:1}
+
+  section{margin-top:22px;scroll-margin-top:80px}
+  section > h2{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-weight:800;
+    margin:0 0 10px;padding-bottom:5px;border-bottom:1px solid var(--navy)}
+  p{margin:0}
+  .summary{text-align:justify}
+
+  .skills{display:flex;flex-wrap:wrap;gap:7px}
+  .skill{font-size:13px;background:var(--tint);color:var(--navy);border:1px solid #d7e3ef;border-radius:6px;padding:4px 10px;cursor:pointer;transition:.15s}
+  .skill:hover,.skill.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .bul{display:none}
+
+  .job{position:relative;padding:12px 0 12px 22px;border-left:2px solid var(--line);margin-left:6px}
+  .job::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:2px solid var(--navy)}
+  .job.current::before{background:var(--navy)}
+  .job-head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;cursor:pointer;user-select:none}
+  .org{font-weight:800;color:var(--ink);letter-spacing:.02em}
+  .loc{color:var(--muted);font-weight:500}
+  .role{font-weight:700;color:var(--navy);margin-top:1px}
+  .dates{font-size:13px;color:var(--muted);white-space:nowrap;font-weight:600}
+  .badge{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:#e5f3ea;color:#1f7a45;border-radius:4px;padding:2px 6px;margin-left:6px;vertical-align:2px}
+  .toggle{width:18px;height:18px;flex:none;color:var(--muted);transition:transform .2s;margin-left:6px;vertical-align:-3px}
+  .job.collapsed .toggle{transform:rotate(-90deg)}
+  .job ul{margin:6px 0 0;padding-left:18px}
+  .job.collapsed ul{display:none}
+  .job li{margin:3px 0}
+  .job li::marker{color:var(--navy)}
+  .sep{color:var(--navy);margin:0 6px;font-weight:400}
+
+  .simple{margin:0;padding:0;list-style:none}
+  .simple li{padding:5px 0;border-bottom:1px dashed var(--line)}
+  .simple li:last-child{border-bottom:0}
+  .muted{color:var(--muted)}
+
+  mark{background:var(--hl);color:inherit;border-radius:2px;padding:0 1px}
+  .dim{opacity:.35;transition:opacity .2s}
+  .exp-tools{float:right;font-size:12px;font-weight:600;letter-spacing:0;text-transform:none}
+  .exp-tools button{border:0;background:none;color:var(--navy);cursor:pointer;font:inherit;padding:0 4px}
+
+  footer.pfoot{margin-top:30px;padding-top:10px;border-top:1px solid var(--line);text-align:center;font-size:11.5px;color:var(--muted);letter-spacing:.06em}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;
+    padding:9px 16px;border-radius:8px;font-size:13px;opacity:0;transition:.25s;pointer-events:none}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* ---------- Animations ---------- */
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  @keyframes drawLine{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(27,76,125,.45)}70%{box-shadow:0 0 0 9px rgba(27,76,125,0)}100%{box-shadow:0 0 0 0 rgba(27,76,125,0)}}
+  @keyframes letters{from{letter-spacing:.5em;opacity:0}to{letter-spacing:.14em;opacity:1}}
+  header.top{position:relative;border-bottom-color:transparent}
+  header.top::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:3px;background:var(--navy);transform-origin:center;animation:drawLine .9s .35s cubic-bezier(.2,.7,.2,1) both}
+  header.top h1{animation:letters 1s cubic-bezier(.2,.7,.2,1) both}
+  .tagline{animation:fadeUp .7s .3s both}
+  .contact{animation:fadeUp .7s .45s both}
+  .side .card{animation:fadeUp .7s both}
+  .side .card:nth-child(2){animation-delay:.15s}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .reveal.in{opacity:1;transform:none}
+  .job.current::before{animation:pulse 2.2s infinite}
+  .job{transition:background .2s}
+  .job:hover{background:linear-gradient(90deg,var(--tint),transparent 80%)}
+  .job:hover::before{transform:scale(1.15)}
+  .job::before{transition:transform .2s}
+  .job ul{overflow:hidden}
+  .skill{transform:translateY(0)}
+  .skill:hover{transform:translateY(-2px);box-shadow:0 4px 10px rgba(27,76,125,.18)}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(27,76,125,.22)}
+  .progress{position:fixed;top:0;left:0;height:3px;background:var(--navy);width:0;z-index:20;transition:width .1s linear}
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .reveal{opacity:1;transform:none}
+  }
+
+  @media (max-width:900px){
+    .wrap{grid-template-columns:1fr}
+    .side{position:static;order:2}
+    .paper{padding:30px 22px}
+    header.top h1{font-size:27px}
+    .job-head{flex-direction:column;gap:0}
+    .nav{display:none}
+    .toolbar-inner{padding:10px 14px}
+    .brand{flex:1}
+  }
+  @media (max-width:560px){
+    body{font-size:14.5px}
+    .summary{text-align:left}
+    .skill{font-size:12.5px;padding:4px 8px}
+    .wrap{margin:14px auto 40px;padding:0 10px;gap:14px}
+    .paper{padding:24px 16px;border-radius:10px}
+    header.top h1{font-size:23px}
+    .tagline{font-size:11.5px;line-height:1.7}
+    .tagline span{margin:0 3px}
+    .contact{flex-direction:column;align-items:center;gap:6px}
+    .btn{padding:9px 11px}
+    .btn-ghost{display:none}
+    .btn .lbl-long{display:none}
+    .job{padding-left:16px;margin-left:4px}
+    .org{font-size:14px}
+    .sep{margin:0 4px}
+    .exp-tools{float:none;display:block;margin-top:4px}
+    .simple li .sep{display:none}
+    .simple li b,.simple li .muted{display:block}
+  }
+
+  /* ---------- Print / PDF: mirrors the original Word layout ---------- */
+  @page{size:A4;margin:12mm 14mm 14mm}
+  @media print{
+    body{background:#fff;font-size:9.8pt;line-height:1.32}
+    .reveal{opacity:1!important;transform:none!important}
+    header.top::after{display:none}
+    header.top{border-bottom-color:var(--navy)!important}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .progress,.toolbar,.side,.copy,.exp-tools,.toggle,.toast,.badge{display:none!important}
+    .wrap{display:block;margin:0;padding:0;max-width:none}
+    .paper{border:0;box-shadow:none;border-radius:0;padding:0}
+    header.top{padding-bottom:8px;border-bottom-width:2px}
+    header.top h1{font-size:22pt}
+    .tagline{font-size:9.5pt;margin:5px 0 5px}
+    .contact{font-size:9.5pt}
+    .contact svg{display:none}
+    .contact span+span::before,.contact a+span::before,.contact span+a::before{content:"|";color:var(--navy);margin-right:8px}
+    section{margin-top:9px}
+    section > h2{font-size:10.5pt;margin-bottom:6px;padding-bottom:3px}
+    .skills{display:block}
+    .skill{display:inline;background:none;border:0;padding:0;color:var(--ink);font-size:10pt}
+    .bul{display:inline;color:var(--navy);margin:0 4px}
+    .job{border:0;margin:0;padding:4px 0 2px;break-inside:avoid}
+    .job::before{display:none}
+    .job.collapsed ul{display:block}
+    .job ul{margin-top:3px}
+    .job li{margin:1.5px 0}
+    .dates{font-size:9.5pt}
+    .simple li{border:0;padding:2px 0}
+    mark{background:none}
+    .dim{opacity:1}
+    a{color:inherit}
+    footer.pfoot{display:none}
+    .job-head{display:flex!important;flex-direction:row!important;align-items:flex-end}
+  }
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <div class="brand">POOJA TIWARI</div>
+    <nav class="nav" id="nav">
+      <a href="#summary">Summary</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#leadership">Leadership</a>
+      <a href="#earlier">Earlier</a>
+      <a href="#education">Education</a>
+      <a href="#technology">Technology</a>
+    </nav>
+    <div class="actions">
+      <button class="btn btn-ghost" onclick="window.print()" title="Print or Save as PDF from the browser">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>Print</button>
+      <a class="btn btn-primary" href="Pooja_Tiwari_Resume.pdf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span class="lbl-long">Download </span>PDF</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+  <aside class="side">
+    <div class="card">
+      <h4>At a glance</h4>
+      <div class="stat"><span>Working with Odoo since</span><b data-count="2018" data-from="2000">2018</b></div>
+      <div class="stat"><span>Odoo versions</span><b>9 – 16</b></div>
+      <div class="stat"><span>Organisations</span><b data-count="6">6</b></div>
+      <div class="stat"><span>Sectors</span><b>Health · Logistics · Edu · Energy</b></div>
+      <div class="stat"><span>Community work</span><b>Since 2013</b></div>
+    </div>
+    <div class="card">
+      <h4>Explore the resume</h4>
+      <input id="q" class="search" type="search" placeholder="Search e.g. CRM, migration, partners…" autocomplete="off">
+      <div class="chips-s" id="quick">
+        <button class="chip-s" data-q="Odoo">Odoo</button>
+        <button class="chip-s" data-q="business development">Business dev</button>
+        <button class="chip-s" data-q="partner">Partnerships</button>
+        <button class="chip-s" data-q="healthcare">Healthcare</button>
+        <button class="chip-s" data-q="requirement">Requirements</button>
+        <button class="chip-s" data-q="migration">Migration</button>
+      </div>
+      <div class="hint" id="hint">Tip: click any core skill to highlight related experience.</div>
+    </div>
+  </aside>
+
+  <main class="paper" id="resume">
+    <header class="top">
+      <h1>POOJA TIWARI</h1>
+      <div class="tagline">BUSINESS DEVELOPMENT<span>|</span>ERP &amp; DIGITAL SOLUTIONS<span>|</span>CLIENT RELATIONSHIPS</div>
+      <div class="contact">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Mumbai, India</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+919699246594">+91-9699-246-594</a><button class="copy" data-copy="+91-9699-246-594" title="Copy phone">copy</button></span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><a href="mailto:poojatiwari62@gmail.com">poojatiwari62@gmail.com</a><button class="copy" data-copy="poojatiwari62@gmail.com" title="Copy email">copy</button></span>
+      </div>
+    </header>
+
+    <section id="summary">
+      <h2>Professional Summary</h2>
+      <p class="summary searchable">Business development and ERP professional with experience across healthcare services, enterprise software, business process improvement and sports-led social impact. Brings a combination of Odoo ERP knowledge, client and stakeholder coordination, business development support, proposal preparation and cross-functional execution. Experienced in translating business requirements into practical workflows across healthcare, logistics, education and operational environments. Seeking opportunities in business development, key account management, enterprise solutions and strategic partnerships.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Core Skills</h2>
+      <div class="skills" id="skillList">
+        <span class="skill" data-q="business development|order-generation|promotion">Business Development Support</span><span class="bul">•</span>
+        <span class="skill" data-q="client|user|relationship">Client Relationship Management</span><span class="bul">•</span>
+        <span class="skill" data-q="key account|client|channel">Key Account Coordination</span><span class="bul">•</span>
+        <span class="skill" data-q="stakeholder">Stakeholder Engagement</span><span class="bul">•</span>
+        <span class="skill" data-q="partner">Partnership Development</span><span class="bul">•</span>
+        <span class="skill" data-q="proposal|presentation|report">Proposal &amp; Presentation Preparation</span><span class="bul">•</span>
+        <span class="skill" data-q="enterprise|solution">Enterprise Solutions</span><span class="bul">•</span>
+        <span class="skill" data-q="Odoo|ERP">ERP / Odoo</span><span class="bul">•</span>
+        <span class="skill" data-q="requirement">Business Requirement Gathering</span><span class="bul">•</span>
+        <span class="skill" data-q="process|workflow">Process Mapping</span><span class="bul">•</span>
+        <span class="skill" data-q="coordinat|project">Project Coordination</span><span class="bul">•</span>
+        <span class="skill" data-q="internal|teams|cross-functional|stakeholder">Cross-functional Collaboration</span><span class="bul">•</span>
+        <span class="skill" data-q="team|coordinat">Team Coordination</span>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Professional Experience <span class="exp-tools"><button data-all="open">Expand all</button>·<button data-all="close">Collapse all</button></span></h2>
+
+      <div class="job current">
+        <div class="job-head"><div><span class="org">QMS MEDICAL ALLIED SERVICES LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
+          <div class="role">Odoo Engineer and Marketing<span class="badge">Current</span></div></div>
+          <div class="dates">Mar 2025 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Work across Odoo ERP, business process support and marketing-related activities within a healthcare services organisation.</li>
+          <li>Support business and operational teams by understanding workflow requirements and coordinating process improvements through ERP.</li>
+          <li>Contribute to corporate healthcare programme coordination, including screening-camp requirements, service discussions and execution support.</li>
+          <li>Support business development initiatives for the CSC channel, including VLE-focused product promotion, partner coordination and order-generation activities.</li>
+          <li>Prepare reports, presentations and internal updates to communicate project progress, operational requirements and outcomes.</li>
+          <li>Coordinate with internal stakeholders to address user issues, support system improvements and maintain continuity of business operations.</li>
+        </ul>
+      </div>
+
+      <div class="job current">
+        <div class="job-head"><div><span class="org">PLAYLAB INDIA FOUNDATION</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
+          <div class="role">Founder<span class="badge">Current</span></div></div>
+          <div class="dates">May 2025 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Founded an organisation focused on expanding access to sports opportunities, training platforms and grassroots development for young people across India.</li>
+          <li>Defined the foundation's vision, strategic direction and programme priorities, with an emphasis on inclusive participation and youth development.</li>
+          <li>Build relationships with schools, communities and potential partners to support programme outreach and collaboration.</li>
+          <li>Develop sports-led initiatives intended to help young people strengthen skills, confidence and pathways for personal and professional growth.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><div><span class="org">GRAVITY ENGINEERING SERVICES PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">India</span>
+          <div class="role">Lead Odoo Engineer</div></div>
+          <div class="dates">Mar 2024 – Mar 2025<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Led Odoo 16 Enterprise customisation and solution development for OLLKOM Logistics.</li>
+          <li>Gathered business requirements and developed ERP functionality across HR, inventory, credit limits, purchase requisitions, depot operations, payment requests and deduction requests.</li>
+          <li>Contributed to migration from Odoo 14 to Odoo 16, including data migration and validation activities.</li>
+          <li>Worked with users and project stakeholders to resolve issues, test enhancements and support system usage.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><div><span class="org">MOUNT MERU INDIA PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
+          <div class="role">Group-level Odoo Manager</div></div>
+          <div class="dates">Aug 2023 – Mar 2024<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Worked on Odoo customisation and development for the India Shared Services Group using Odoo 15 Enterprise.</li>
+          <li>Coordinated business requirements and vendor interactions for petroleum and LPG initiatives, including lubricants and cylinder-management workflows.</li>
+          <li>Supported requirement planning for an agriculture business vertical and alignment of operational needs with ERP processes.</li>
+          <li>Contributed to configuration and development across inventory, credit limits, purchase requisitions and depot operations.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><div><span class="org">DEXRA SOLUTION PRIVATE LIMITED</span><span class="sep">|</span><span class="loc">Chennai, India</span>
+          <div class="role">Senior Odoo Developer</div></div>
+          <div class="dates">Aug 2022 – Aug 2023<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Developed and integrated Odoo functionalities for education-sector clients, including HRMS, student management, fee management, university management, calendar and timetable workflows.</li>
+          <li>Customised solutions for school and college clients across multiple Odoo versions, aligning system functionality with client requirements.</li>
+          <li>Participated in project discussions and supported onboarding-related activities.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head"><div><span class="org">QMS MEDICAL ALLIED SERVICES LIMITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
+          <div class="role">Odoo Developer</div></div>
+          <div class="dates">Feb 2019 – Jul 2022<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Worked on the healthcare-camp application used by medical representatives and field officers to support screening operations.</li>
+          <li>Supported development and enhancement of the organisation's Odoo ERP system.</li>
+          <li>Mapped business processes into ERP workflows and supported process design across sales, purchase, inventory, manufacturing, HRMS, calendar and CRM.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="leadership">
+      <h2>Leadership &amp; Community Experience</h2>
+      <div class="job current">
+        <div class="job-head"><div><span class="org">ANSTRENGUNG UNITED</span><span class="sep">|</span><span class="loc">Mumbai, India</span>
+          <div class="role">Social Worker / Sports Development Volunteer</div></div>
+          <div class="dates">Jan 2013 – Present<svg class="toggle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg></div></div>
+        <ul>
+          <li>Contribute to grassroots sports development and youth empowerment through mentorship and community outreach.</li>
+          <li>Support initiatives that promote equal opportunity, sports participation, talent development and personal growth among young people.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="earlier">
+      <h2>Earlier Experience</h2>
+      <ul class="simple searchable">
+        <li><b>Technogeo Soft Solution Pvt. Ltd.</b><span class="sep">|</span>Odoo Trainee<span class="sep">|</span><span class="muted">Oct 2018 – Jan 2019</span></li>
+        <li><b>Playerzpot Media Pvt. Ltd.</b><span class="sep">|</span>PHP Trainee<span class="sep">|</span><span class="muted">Jan 2018 – Apr 2018</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ul class="simple searchable">
+        <li><b>Master of Computer Applications (MCA)</b><span class="sep">|</span>Thakur Institute of Management Studies, Career Development &amp; Research, University of Mumbai<span class="sep">|</span><span class="muted">2018</span></li>
+        <li><b>Bachelor of Science – Mathematics</b><span class="sep">|</span>Guru Nanak Khalsa College, University of Mumbai<span class="sep">|</span><span class="muted">2013</span></li>
+      </ul>
+    </section>
+
+    <section id="technology">
+      <h2>Technology</h2>
+      <p class="searchable">Odoo ERP (versions 9–16 reflected in project history)<span class="sep">•</span>Python<span class="sep">•</span>PostgreSQL<span class="sep">•</span>HTML / XML<span class="sep">•</span>CRM<span class="sep">•</span>ERP workflow configuration and process mapping<span class="sep">•</span>Reporting</p>
+    </section>
+
+    <footer class="pfoot">POOJA TIWARI | BUSINESS DEVELOPMENT &amp; ERP SOLUTIONS</footer>
+  </main>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  const $ = (s, r=document) => r.querySelector(s), $$ = (s, r=document) => [...r.querySelectorAll(s)];
+
+  // Collapsible roles
+  $$('.job-head').forEach(h => h.addEventListener('click', () => h.parentElement.classList.toggle('collapsed')));
+  $$('[data-all]').forEach(b => b.addEventListener('click', () =>
+    $$('.job').forEach(j => j.classList.toggle('collapsed', b.dataset.all === 'close'))));
+
+  // Copy contact details
+  const toast = msg => { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 1600); };
+  $$('.copy').forEach(b => b.addEventListener('click', e => {
+    e.preventDefault();
+    navigator.clipboard.writeText(b.dataset.copy).then(() => toast('Copied ' + b.dataset.copy));
+  }));
+
+  // Search / highlight
+  const targets = () => [...$$('.job li'), ...$$('.searchable')];
+  const originals = new Map();
+  targets().forEach(el => originals.set(el, el.innerHTML));
+  const esc = s => s.replace(/[.*+?^${}()[\]\\]/g, '\\$&');
+
+  function highlight(query){
+    const terms = query.split(/[|,]/).map(t => t.trim()).filter(Boolean);
+    let count = 0;
+    originals.forEach((html, el) => { el.innerHTML = html; el.classList.remove('dim'); });
+    $$('.job').forEach(j => j.classList.remove('dim'));
+    if (!terms.length){ $('#hint').textContent = 'Tip: click any core skill to highlight related experience.'; return; }
+    const re = new RegExp('(' + terms.map(esc).join('|') + ')', 'gi');
+    originals.forEach((html, el) => {
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+      let hit = false;
+      nodes.forEach(n => {
+        if (!re.test(n.nodeValue)) return; re.lastIndex = 0; hit = true;
+        const span = document.createElement('span');
+        span.innerHTML = n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re, m => { count++; return '<mark>' + m + '</mark>'; });
+        n.replaceWith(...span.childNodes);
+      });
+      if (el.matches('.job li')) el.classList.toggle('dim', !hit);
+    });
+    $$('.job').forEach(j => { const any = $$('li', j).some(li => !li.classList.contains('dim')); j.classList.toggle('dim', !any); if (any) j.classList.remove('collapsed'); });
+    $('#hint').textContent = count ? count + ' match' + (count > 1 ? 'es' : '') + ' highlighted.' : 'No matches.';
+    const first = $('mark'); if (first) first.scrollIntoView({behavior:'smooth', block:'center'});
+  }
+
+  const q = $('#q');
+  let timer;
+  q.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(() => { clearActive(); highlight(q.value); }, 200); });
+  const clearActive = () => $$('.skill.on, .chip-s.on').forEach(x => x.classList.remove('on'));
+  $$('.skill, .chip-s').forEach(c => c.addEventListener('click', () => {
+    const was = c.classList.contains('on');
+    clearActive();
+    if (was){ q.value = ''; highlight(''); return; }
+    c.classList.add('on'); q.value = c.dataset.q.replace(/\|/g, ', '); highlight(c.dataset.q);
+  }));
+  q.addEventListener('keydown', e => { if (e.key === 'Escape'){ q.value=''; clearActive(); highlight(''); } });
+
+  // Clear highlights before printing so the PDF stays clean
+  window.addEventListener('beforeprint', () => { $$('.reveal').forEach(r => r.classList.add('in')); q.value=''; clearActive(); highlight(''); });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  $$('main section, .job').forEach((el, i) => { el.classList.add('reveal'); io.observe(el); });
+
+  // Scroll progress
+  const bar = $('#progress');
+  const onScroll = () => { const h = document.documentElement; bar.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%'; };
+  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Count-up numbers in the sidebar
+  $$('[data-count]').forEach(el => {
+    const end = +el.dataset.count, start = +(el.dataset.from || 0), t0 = performance.now(), dur = 1200;
+    const step = t => { const p = Math.min(1, (t - t0) / dur), v = Math.round(start + (end - start) * (1 - Math.pow(1 - p, 3))); el.textContent = v; if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+
+  // Active nav link
+  const links = $$('#nav a');
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin:'-40% 0px -55% 0px'});
+  $$('main section').forEach(s => obs.observe(s));
+})();
+</script>
+</body>
+</html>
